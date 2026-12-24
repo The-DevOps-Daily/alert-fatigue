@@ -6,6 +6,7 @@ import argparse, datetime as dt, gzip, json, os, shutil, subprocess, sys, time
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(__file__))
+import paths
 from sim.cluster import Sim
 from sim.series import Builder
 from sim.scenario import DAY, N_STEPS, STEP, WARMUP_DAYS
@@ -19,7 +20,7 @@ ap.add_argument("--truth-only", action="store_true", help="rewrite the ground tr
 ap.add_argument("--tsdb", default=None, help="backfill each chunk into this TSDB with promtool right away and delete it (saves space)")
 ap.add_argument("--window", nargs=2, type=int, default=None, metavar=("K0", "K1"),
                 help="also write the per-target samples of steps K0..K1 for scripts/live/exporter.py")
-ap.add_argument("--promtool", default=os.environ.get("BIN", "/dev/shm/af/bin") + "/promtool")
+ap.add_argument("--promtool", default=os.path.join(paths.BIN, "promtool"))
 args = ap.parse_args()
 
 t0 = int(dt.datetime.fromisoformat(args.t0.replace("Z", "+00:00")).timestamp())

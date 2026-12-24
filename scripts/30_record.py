@@ -13,11 +13,12 @@ import argparse, json, os, shutil, subprocess, sys, time, urllib.parse, urllib.r
 import yaml
 
 sys.path.insert(0, os.path.dirname(__file__))
+import paths
 from sim.scenario import N_STEPS, STEP
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--work", required=True)
-ap.add_argument("--bin", default=os.environ.get("BIN", "/dev/shm/af/bin"))
+ap.add_argument("--bin", default=paths.BIN)
 ap.add_argument("--port", type=int, default=int(os.environ.get("PROM_PORT", 19090)))
 args = ap.parse_args()
 root = os.path.join(os.path.dirname(__file__), "..")

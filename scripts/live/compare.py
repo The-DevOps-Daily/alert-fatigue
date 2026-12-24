@@ -6,7 +6,7 @@ The offline side starts from empty state at the window start, like the freshly s
 Prometheus (no ALERTS_FOR_STATE to restore). SLO ticket alerts read 1d and 3d recordings that the
 live instance has no history for, so both sides drop them.
 
-usage: python3 scripts/live/compare.py [--live /dev/shm/af/live] [--out results/live-check.json]
+usage: python3 scripts/live/compare.py [--live $AF_DIR/live] [--out results/live-check.json]
 """
 import argparse, gzip, json, os, sys, urllib.parse, urllib.request
 from collections import defaultdict
@@ -19,9 +19,10 @@ import yaml
 A = import_module("50_alerts")
 M = import_module("60_alertmanager")
 from sim.scenario import STEP
+import paths
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--live", default="/dev/shm/af/live")
+ap.add_argument("--live", default=paths.LIVE)
 ap.add_argument("--out", default="results/live-check.json")
 ap.add_argument("--tolerance", type=int, default=90, help="seconds")
 args = ap.parse_args()

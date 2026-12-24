@@ -1,5 +1,17 @@
 # shared helpers; source me
-BIN=${BIN:-/dev/shm/af/bin}
+# Binaries and work data live under AF_DIR, a directory owned by you (default ~/.cache/alert-fatigue).
+# Point AF_DIR at a tmpfs directory you own for speed; never at a shared path like /dev/shm itself.
+AF_DIR=${AF_DIR:-${XDG_CACHE_HOME:-$HOME/.cache}/alert-fatigue}
+own_dir() {  # create $1 with mode 0700 and refuse anything that is not a real directory owned by us
+  mkdir -p "$1" && chmod 0700 "$1" 2>/dev/null
+  if [ -L "$1" ] || [ ! -d "$1" ] || [ ! -O "$1" ]; then
+    echo "refusing $1: not a directory owned by $(id -un)" >&2; exit 1
+  fi
+}
+own_dir "$AF_DIR"
+BIN=${BIN:-$AF_DIR/bin}
+WORK=${WORK:-$AF_DIR/work}
+LIVE=${LIVE:-$AF_DIR/live}
 PROM_PORT=${PROM_PORT:-19090}
 prom_start() {  # $1 = tsdb dir
   if curl -sf "http://127.0.0.1:$PROM_PORT/-/ready" > /dev/null; then

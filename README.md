@@ -1,11 +1,16 @@
 # alert-fatigue
 
 ```bash
-scripts/00_fetch.sh                      # Prometheus 3.17.0, Alertmanager 0.35.1, promtool into $BIN (arm64 or amd64)
-WORK=/dev/shm/af/work scripts/run_seed.sh 1   # one synthetic week: simulate, backfill, evaluate, score (20-30 min on a Raspberry Pi 4)
-for s in 2 3 4; do WORK=/dev/shm/af/work scripts/run_seed.sh $s; done
-python3 scripts/80_summary.py            # results/summary.md and results/charts.json
+scripts/00_fetch.sh            # Prometheus 3.17.0, Alertmanager 0.35.1, promtool (arm64 or amd64), SHA-256 checked
+scripts/run_seed.sh 1          # one synthetic week: simulate, backfill, evaluate, score (20-30 min on a Raspberry Pi 4)
+for s in 2 3 4; do scripts/run_seed.sh $s; done
+python3 scripts/80_summary.py  # results/summary.md and results/charts.json
 ```
+
+Binaries and work data go to `$AF_DIR` (default `~/.cache/alert-fatigue`, about 150 MB per week plus
+300 MB of binaries). The scripts create it with mode 0700 and refuse a path that is not a directory you
+own. For speed, point it at a tmpfs directory you own, for example `AF_DIR=$XDG_RUNTIME_DIR/af` if
+that is large enough.
 
 Python 3.11 with numpy and PyYAML. No Docker, no cluster, nothing paid.
 
@@ -96,4 +101,5 @@ live `ALERTS` series and webhook notifications with what `50_alerts.py` and `60_
 predict for the same window (`scripts/live/compare.py`, output `results/live-check.json`).
 
 `results/MANIFEST.sha256` holds the SHA-256 of every script, config and rule file as they were when
-seeds 1 to 4 were scored (`sha256sum -c results/MANIFEST.sha256`). `scripts/85_sli_peaks.py`, `scripts/80_summary.py` and `scripts/live/run.sh` were edited after seeds 1 to 4 ran; they only read results.
+seeds 1 to 4 were scored, at commit a5baa60 (`git checkout a5baa60 && sha256sum -c results/MANIFEST.sha256`).
+Later commits changed only the default paths and the download checks. `scripts/80_summary.py` and `scripts/85_sli_peaks.py` were edited after seeds 1 to 4 ran and only read results; `scripts/live/run.sh` only drives the live check.

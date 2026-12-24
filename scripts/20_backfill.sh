@@ -3,7 +3,7 @@
 # usage: scripts/20_backfill.sh $WORK/seed-1
 set -euo pipefail
 W=$1
-BIN=${BIN:-/dev/shm/af/bin}
+. "$(dirname "$0")/lib.sh"
 rm -rf "$W/tsdb" && mkdir -p "$W/tsdb"
 for f in "$W"/om/chunk-*.om.gz; do
   gunzip -c "$f" > "$W/chunk.om"

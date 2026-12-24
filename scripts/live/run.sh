@@ -6,7 +6,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 S=$1; W=$2; K0=$3; shift 3
-export LIVE=${LIVE:-/dev/shm/af/live}
+. scripts/lib.sh
+export AF_DIR BIN LIVE
 HOURS=${HOURS:-2}
 scripts/live/prepare.sh "$S" "$W" "$K0" "$@"
 python3 scripts/30_record.py --work "$LIVE/offline"

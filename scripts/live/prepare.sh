@@ -5,9 +5,10 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 S=$1; W=$2; K0=$3; shift 3
-L=${LIVE:-/dev/shm/af/live}
+. scripts/lib.sh
+L=$LIVE
 T0=$((W - K0 * 30))
-mkdir -p "$L"
+own_dir "$L"
 echo "{\"seed\": $S, \"W\": $W, \"k0\": $K0, \"t0\": $T0, \"configs\": \"$*\"}" > "$L/live.json"
 python3 scripts/10_generate.py --seed "$S" --work "$L/offline" --t0 "$(date -u -d @"$T0" +%Y-%m-%dT%H:%M:%SZ)" --results "$L/truth" --tsdb "$L/offline/tsdb" --window "$K0" "$((K0 + ${HOURS:-2} * 120))"
 for c in "$@"; do

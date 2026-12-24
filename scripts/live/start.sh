@@ -2,8 +2,8 @@
 # Live check, step 2 (run just before W): exporter, webhook receiver, one Prometheus + Alertmanager per config.
 set -euo pipefail
 cd "$(dirname "$0")/../.."
-L=${LIVE:-/dev/shm/af/live}
-BIN=${BIN:-/dev/shm/af/bin}
+. scripts/lib.sh
+L=$LIVE
 read -r S W K0 T0 CONFIGS < <(python3 -c "import json;d=json.load(open('$L/live.json'));print(d['seed'],d['W'],d['k0'],d['t0'],d['configs'])")
 K1=$((K0 + ${HOURS:-2} * 120))
 nohup python3 scripts/live/receiver.py 19500 "$L/notifications.jsonl" > "$L/receiver.log" 2>&1 &
