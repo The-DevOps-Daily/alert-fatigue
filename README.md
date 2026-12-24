@@ -105,3 +105,11 @@ predict for the same window (`scripts/live/compare.py`, output `results/live-che
 `results/MANIFEST.sha256` holds the SHA-256 of every script, config and rule file as they were when
 seeds 1 to 4 were scored, at commit a5baa60 (`git checkout a5baa60 && sha256sum -c results/MANIFEST.sha256`).
 Later commits changed only the default paths and the download checks. `scripts/80_summary.py` and `scripts/85_sli_peaks.py` were edited after seeds 1 to 4 ran and only read results; `scripts/live/run.sh` only drives the live check.
+
+The recorded run (`results/live-check.json`, seed 1, window 14:00-16:00 on the simulated Thursday,
+configs kps-stock, awesome-stock and kps-slo) used the scripts at commit a5baa60. All 32 alert
+episodes the pipeline predicted fired live (fired 30-90 s later than predicted), with none extra,
+and all 6 predicted notifications arrived with the same alerts (21-45 s later). The one extra live
+notification is the slow-burn `CheckoutAvailabilityBudgetBurn` warning: the live servers have no
+history of the recorded 5-minute ratio, so their 1d/3d averages cover only the window, and
+`compare.py` leaves slow-burn alerts out on both sides.

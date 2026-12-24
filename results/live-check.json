@@ -1,0 +1,82 @@
+{
+ "window": {
+  "start": 1798092000,
+  "end": 1798099200,
+  "seed": 1,
+  "k0": 16080
+ },
+ "tolerance_s": 90,
+ "configs": {
+  "kps-stock": {
+   "episodes_offline": 0,
+   "episodes_live": 0,
+   "episodes_matched": 0,
+   "fired_diff_s": {
+    "min": null,
+    "max": null,
+    "median": null
+   },
+   "offline_only": [],
+   "live_only": [],
+   "notifications_offline": 0,
+   "notifications_live": 0,
+   "notifications_matched": 0,
+   "notification_diff_s": {
+    "min": null,
+    "max": null
+   },
+   "notifications_offline_only": [],
+   "notifications_live_only": []
+  },
+  "awesome-stock": {
+   "episodes_offline": 31,
+   "episodes_live": 31,
+   "episodes_matched": 31,
+   "fired_diff_s": {
+    "min": 30.0,
+    "max": 90.0,
+    "median": 30.0
+   },
+   "offline_only": [],
+   "live_only": [],
+   "notifications_offline": 4,
+   "notifications_live": 4,
+   "notifications_matched": 4,
+   "notification_diff_s": {
+    "min": 20.86958956718445,
+    "max": 20.874829053878784
+   },
+   "notifications_offline_only": [],
+   "notifications_live_only": []
+  },
+  "kps-slo": {
+   "episodes_offline": 1,
+   "episodes_live": 1,
+   "episodes_matched": 1,
+   "fired_diff_s": {
+    "min": 60.0,
+    "max": 60.0,
+    "median": 60.0
+   },
+   "offline_only": [],
+   "live_only": [],
+   "notifications_offline": 2,
+   "notifications_live": 3,
+   "notifications_matched": 2,
+   "notification_diff_s": {
+    "min": 41.51012706756592,
+    "max": 44.68995475769043
+   },
+   "notifications_offline_only": [],
+   "notifications_live_only": [
+    {
+     "t": 1211,
+     "receiver": "chat",
+     "alerts": [
+      "CheckoutAvailabilityBudgetBurn"
+     ]
+    }
+   ]
+  }
+ }
+}
