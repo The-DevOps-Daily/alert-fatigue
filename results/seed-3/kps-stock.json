@@ -1,0 +1,133 @@
+{
+ "config": "kps-stock",
+ "seed": 3,
+ "episodes": 235,
+ "alert_series": 13,
+ "rules_that_fired": 5,
+ "short_under_5m": 140,
+ "refires_within_30m": 192,
+ "median_episode_min": 2.5,
+ "by_class": {
+  "ticket": 231,
+  "incident": 1,
+  "noise": 3
+ },
+ "by_kind": {
+  "conntrack_high": 196,
+  "cpu_throttling": 34,
+  "nightly_batch": 3,
+  "job_failed": 1,
+  "disk_fill": 1
+ },
+ "chat_messages": 57,
+ "chat_with_incident": 1,
+ "chat_by_kind": {
+  "conntrack_high": 52,
+  "nightly_batch": 3,
+  "job_failed": 1,
+  "disk_fill": 1
+ },
+ "pager_notifications": 0,
+ "pages": 0,
+ "pages_actionable": 0,
+ "pages_night": 0,
+ "pages_closed_within_15m": 0,
+ "page_kinds": {},
+ "detection": {
+  "outage_a": {
+   "start": 1796822550,
+   "end": 1796825490,
+   "impact_start": 1796822580,
+   "alert_series": 0,
+   "alertnames": {},
+   "first_page_after_impact_min": null,
+   "first_chat_after_impact_min": null,
+   "first_page_min": null,
+   "first_page_opened_incident": null,
+   "first_page_alerts": null,
+   "first_chat_min": null,
+   "pager_notifications": 0,
+   "chat_notifications": 0
+  },
+  "outage_b": {
+   "start": 1797021000,
+   "end": 1797023250,
+   "impact_start": 1797021030,
+   "alert_series": 0,
+   "alertnames": {},
+   "first_page_after_impact_min": null,
+   "first_chat_after_impact_min": null,
+   "first_page_min": null,
+   "first_page_opened_incident": null,
+   "first_page_alerts": null,
+   "first_chat_min": null,
+   "pager_notifications": 0,
+   "chat_notifications": 0
+  },
+  "disk_fill": {
+   "start": 1796813880,
+   "end": 1796896980,
+   "impact_start": null,
+   "alert_series": 1,
+   "alertnames": {
+    "NodeFilesystemSpaceFillingUp": 1
+   },
+   "first_page_after_impact_min": null,
+   "first_chat_after_impact_min": 1061.5,
+   "first_page_min": null,
+   "first_page_opened_incident": null,
+   "first_page_alerts": null,
+   "first_chat_min": 1061.5,
+   "pager_notifications": 0,
+   "chat_notifications": 1
+  }
+ },
+ "per_rule": {
+  "NodeHighNumberConntrackEntriesUsed|warning": {
+   "episodes": 196,
+   "series": 3,
+   "short_under_5m": 138,
+   "refires": 174,
+   "kinds": {
+    "conntrack_high": 196
+   }
+  },
+  "CPUThrottlingHigh|info": {
+   "episodes": 34,
+   "series": 6,
+   "short_under_5m": 2,
+   "refires": 18,
+   "kinds": {
+    "cpu_throttling": 34
+   }
+  },
+  "NodeSystemSaturation|warning": {
+   "episodes": 3,
+   "series": 2,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 3
+   }
+  },
+  "KubeJobFailed|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "job_failed": 1
+   }
+  },
+  "NodeFilesystemSpaceFillingUp|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "disk_fill": 1
+   }
+  }
+ },
+ "incidents": []
+}

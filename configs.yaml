@@ -1,0 +1,40 @@
+# Each configuration = which rule files are loaded, what is changed in them, and which
+# Alertmanager config routes the result. Expressions are never edited.
+# Overrides:
+#   min_for          raise every rule's `for` to at least this
+#   keep_firing_for  set keep_firing_for on every rule (Prometheus 2.42+)
+#   page_only        alerts allowed to stay severity=critical; every other critical becomes warning
+#   exempt           rule files the overrides do not touch
+configs:
+  kps-stock:
+    rules: ["kube-prometheus-stack-*"]
+    alertmanager: config/am-stock.yaml
+  awesome-stock:
+    rules: ["awesome-*"]
+    alertmanager: config/am-stock.yaml
+  kps-hygiene:
+    rules: ["kube-prometheus-stack-*"]
+    alertmanager: config/am-stock.yaml
+    overrides: {min_for: 5m, keep_firing_for: 10m}
+  awesome-hygiene:
+    rules: ["awesome-*"]
+    alertmanager: config/am-stock.yaml
+    overrides: {min_for: 5m, keep_firing_for: 10m}
+  kps-slo:
+    rules: ["kube-prometheus-stack-*", "slo-alerts.yaml"]
+    alertmanager: config/am-stock.yaml
+    overrides:
+      min_for: 5m
+      keep_firing_for: 10m
+      exempt: ["slo-alerts.yaml"]
+      page_only: [CheckoutAvailabilityBudgetBurn, CheckoutLatencyBudgetBurn, BrowseAvailabilityBudgetBurn,
+                  NodeFilesystemSpaceFillingUp, NodeFilesystemAlmostOutOfSpace, KubePersistentVolumeFillingUp]
+  awesome-slo:
+    rules: ["awesome-*", "slo-alerts.yaml"]
+    alertmanager: config/am-stock.yaml
+    overrides:
+      min_for: 5m
+      keep_firing_for: 10m
+      exempt: ["slo-alerts.yaml"]
+      page_only: [CheckoutAvailabilityBudgetBurn, CheckoutLatencyBudgetBurn, BrowseAvailabilityBudgetBurn,
+                  HostOutOfDiskSpace, KubernetesVolumeOutOfDiskSpace]

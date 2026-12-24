@@ -1,0 +1,123 @@
+groups:
+- name: slo-sli-short
+  rules:
+  - record: slo:sli_error:ratio_rate5m
+    expr: '(sum(rate(http_requests_total{job="frontend",handler="/checkout",code=~"5.."}[5m])))
+
+      /
+
+      (sum(rate(http_requests_total{job="frontend",handler="/checkout"}[5m])))'
+    labels:
+      slo: checkout-availability
+  - record: slo:sli_error:ratio_rate30m
+    expr: '(sum(rate(http_requests_total{job="frontend",handler="/checkout",code=~"5.."}[30m])))
+
+      /
+
+      (sum(rate(http_requests_total{job="frontend",handler="/checkout"}[30m])))'
+    labels:
+      slo: checkout-availability
+  - record: slo:sli_error:ratio_rate1h
+    expr: '(sum(rate(http_requests_total{job="frontend",handler="/checkout",code=~"5.."}[1h])))
+
+      /
+
+      (sum(rate(http_requests_total{job="frontend",handler="/checkout"}[1h])))'
+    labels:
+      slo: checkout-availability
+  - record: slo:sli_error:ratio_rate2h
+    expr: '(sum(rate(http_requests_total{job="frontend",handler="/checkout",code=~"5.."}[2h])))
+
+      /
+
+      (sum(rate(http_requests_total{job="frontend",handler="/checkout"}[2h])))'
+    labels:
+      slo: checkout-availability
+  - record: slo:sli_error:ratio_rate6h
+    expr: '(sum(rate(http_requests_total{job="frontend",handler="/checkout",code=~"5.."}[6h])))
+
+      /
+
+      (sum(rate(http_requests_total{job="frontend",handler="/checkout"}[6h])))'
+    labels:
+      slo: checkout-availability
+  - record: slo:sli_error:ratio_rate5m
+    expr: '(sum(rate(http_request_duration_seconds_count{job="frontend",handler="/checkout"}[5m])) - sum(rate(http_request_duration_seconds_bucket{job="frontend",handler="/checkout",le="1"}[5m])))
+
+      /
+
+      (sum(rate(http_request_duration_seconds_count{job="frontend",handler="/checkout"}[5m])))'
+    labels:
+      slo: checkout-latency
+  - record: slo:sli_error:ratio_rate30m
+    expr: '(sum(rate(http_request_duration_seconds_count{job="frontend",handler="/checkout"}[30m])) - sum(rate(http_request_duration_seconds_bucket{job="frontend",handler="/checkout",le="1"}[30m])))
+
+      /
+
+      (sum(rate(http_request_duration_seconds_count{job="frontend",handler="/checkout"}[30m])))'
+    labels:
+      slo: checkout-latency
+  - record: slo:sli_error:ratio_rate1h
+    expr: '(sum(rate(http_request_duration_seconds_count{job="frontend",handler="/checkout"}[1h])) - sum(rate(http_request_duration_seconds_bucket{job="frontend",handler="/checkout",le="1"}[1h])))
+
+      /
+
+      (sum(rate(http_request_duration_seconds_count{job="frontend",handler="/checkout"}[1h])))'
+    labels:
+      slo: checkout-latency
+  - record: slo:sli_error:ratio_rate2h
+    expr: '(sum(rate(http_request_duration_seconds_count{job="frontend",handler="/checkout"}[2h])) - sum(rate(http_request_duration_seconds_bucket{job="frontend",handler="/checkout",le="1"}[2h])))
+
+      /
+
+      (sum(rate(http_request_duration_seconds_count{job="frontend",handler="/checkout"}[2h])))'
+    labels:
+      slo: checkout-latency
+  - record: slo:sli_error:ratio_rate6h
+    expr: '(sum(rate(http_request_duration_seconds_count{job="frontend",handler="/checkout"}[6h])) - sum(rate(http_request_duration_seconds_bucket{job="frontend",handler="/checkout",le="1"}[6h])))
+
+      /
+
+      (sum(rate(http_request_duration_seconds_count{job="frontend",handler="/checkout"}[6h])))'
+    labels:
+      slo: checkout-latency
+  - record: slo:sli_error:ratio_rate5m
+    expr: '(sum(rate(http_requests_total{job="frontend",handler="/browse",code=~"5.."}[5m])))
+
+      /
+
+      (sum(rate(http_requests_total{job="frontend",handler="/browse"}[5m])))'
+    labels:
+      slo: browse-availability
+  - record: slo:sli_error:ratio_rate30m
+    expr: '(sum(rate(http_requests_total{job="frontend",handler="/browse",code=~"5.."}[30m])))
+
+      /
+
+      (sum(rate(http_requests_total{job="frontend",handler="/browse"}[30m])))'
+    labels:
+      slo: browse-availability
+  - record: slo:sli_error:ratio_rate1h
+    expr: '(sum(rate(http_requests_total{job="frontend",handler="/browse",code=~"5.."}[1h])))
+
+      /
+
+      (sum(rate(http_requests_total{job="frontend",handler="/browse"}[1h])))'
+    labels:
+      slo: browse-availability
+  - record: slo:sli_error:ratio_rate2h
+    expr: '(sum(rate(http_requests_total{job="frontend",handler="/browse",code=~"5.."}[2h])))
+
+      /
+
+      (sum(rate(http_requests_total{job="frontend",handler="/browse"}[2h])))'
+    labels:
+      slo: browse-availability
+  - record: slo:sli_error:ratio_rate6h
+    expr: '(sum(rate(http_requests_total{job="frontend",handler="/browse",code=~"5.."}[6h])))
+
+      /
+
+      (sum(rate(http_requests_total{job="frontend",handler="/browse"}[6h])))'
+    labels:
+      slo: browse-availability

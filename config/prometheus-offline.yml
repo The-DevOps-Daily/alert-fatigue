@@ -1,0 +1,3 @@
+# Query-only Prometheus over the backfilled TSDB: no scrapes, no rule evaluation.
+global:
+  scrape_interval: 30s

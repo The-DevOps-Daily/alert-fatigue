@@ -1,0 +1,164 @@
+{
+ "config": "kps-hygiene",
+ "seed": 4,
+ "episodes": 35,
+ "alert_series": 13,
+ "rules_that_fired": 8,
+ "short_under_5m": 0,
+ "refires_within_30m": 4,
+ "median_episode_min": 295.5,
+ "by_class": {
+  "ticket": 30,
+  "incident": 4,
+  "noise": 1
+ },
+ "by_kind": {
+  "cpu_throttling": 14,
+  "conntrack_high": 14,
+  "disk_fill": 4,
+  "job_failed": 1,
+  "hpa_at_max": 1,
+  "nightly_batch": 1
+ },
+ "chat_messages": 17,
+ "chat_with_incident": 2,
+ "chat_by_kind": {
+  "conntrack_high": 12,
+  "disk_fill": 2,
+  "job_failed": 1,
+  "nightly_batch": 1,
+  "hpa_at_max": 1
+ },
+ "pager_notifications": 0,
+ "pages": 0,
+ "pages_actionable": 0,
+ "pages_night": 0,
+ "pages_closed_within_15m": 0,
+ "page_kinds": {},
+ "detection": {
+  "outage_a": {
+   "start": 1796910120,
+   "end": 1796913180,
+   "impact_start": 1796910150,
+   "alert_series": 0,
+   "alertnames": {},
+   "first_page_after_impact_min": null,
+   "first_chat_after_impact_min": null,
+   "first_page_min": null,
+   "first_page_opened_incident": null,
+   "first_page_alerts": null,
+   "first_chat_min": null,
+   "pager_notifications": 0,
+   "chat_notifications": 0
+  },
+  "outage_b": {
+   "start": 1797018360,
+   "end": 1797021450,
+   "impact_start": 1797018390,
+   "alert_series": 0,
+   "alertnames": {},
+   "first_page_after_impact_min": null,
+   "first_chat_after_impact_min": null,
+   "first_page_min": null,
+   "first_page_opened_incident": null,
+   "first_page_alerts": null,
+   "first_chat_min": null,
+   "pager_notifications": 0,
+   "chat_notifications": 0
+  },
+  "disk_fill": {
+   "start": 1796816970,
+   "end": 1796896290,
+   "impact_start": null,
+   "alert_series": 3,
+   "alertnames": {
+    "KubeNodePressure": 1,
+    "KubeNodeEviction": 1,
+    "NodeFilesystemSpaceFillingUp": 2
+   },
+   "first_page_after_impact_min": null,
+   "first_chat_after_impact_min": 912.0,
+   "first_page_min": null,
+   "first_page_opened_incident": null,
+   "first_page_alerts": null,
+   "first_chat_min": 912.0,
+   "pager_notifications": 0,
+   "chat_notifications": 2
+  }
+ },
+ "per_rule": {
+  "CPUThrottlingHigh|info": {
+   "episodes": 14,
+   "series": 4,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "cpu_throttling": 14
+   }
+  },
+  "NodeHighNumberConntrackEntriesUsed|warning": {
+   "episodes": 14,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 4,
+   "kinds": {
+    "conntrack_high": 14
+   }
+  },
+  "NodeFilesystemSpaceFillingUp|warning": {
+   "episodes": 2,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "disk_fill": 2
+   }
+  },
+  "KubeJobFailed|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "job_failed": 1
+   }
+  },
+  "KubeHpaMaxedOut|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "hpa_at_max": 1
+   }
+  },
+  "KubeNodePressure|info": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "disk_fill": 1
+   }
+  },
+  "KubeNodeEviction|info": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "disk_fill": 1
+   }
+  },
+  "NodeSystemSaturation|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 1
+   }
+  }
+ },
+ "incidents": []
+}

@@ -1,0 +1,36 @@
+{
+ "outage_a": {
+  "minutes": 51.5,
+  "checkout-availability_5m_max": 0.8351,
+  "checkout-availability_30m_max": 0.377,
+  "checkout-availability_1h_max": 0.2618,
+  "checkout-availability_6h_max": 0.0432,
+  "checkout-availability_page_threshold_1h": 0.072,
+  "checkout-availability_page_threshold_6h": 0.03,
+  "checkout-latency_5m_max": 0.0032,
+  "checkout-latency_30m_max": 0.0018,
+  "checkout-latency_1h_max": 0.0018,
+  "checkout-latency_6h_max": 0.0017,
+  "checkout-latency_page_threshold_1h": 0.144,
+  "checkout-latency_page_threshold_6h": 0.06,
+  "checkout-availability_1m_max": 1.0,
+  "minutes_1m_error_ratio_over_1pct": 48.0
+ },
+ "outage_b": {
+  "minutes": 47.5,
+  "checkout-availability_5m_max": 0.2598,
+  "checkout-availability_30m_max": 0.2543,
+  "checkout-availability_1h_max": 0.2005,
+  "checkout-availability_6h_max": 0.0362,
+  "checkout-availability_page_threshold_1h": 0.072,
+  "checkout-availability_page_threshold_6h": 0.03,
+  "checkout-latency_5m_max": 0.2368,
+  "checkout-latency_30m_max": 0.2274,
+  "checkout-latency_1h_max": 0.1807,
+  "checkout-latency_6h_max": 0.0341,
+  "checkout-latency_page_threshold_1h": 0.144,
+  "checkout-latency_page_threshold_6h": 0.06,
+  "checkout-availability_1m_max": 0.2767,
+  "minutes_1m_error_ratio_over_1pct": 47.0
+ }
+}

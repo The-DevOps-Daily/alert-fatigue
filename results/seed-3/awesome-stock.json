@@ -1,0 +1,590 @@
+{
+ "config": "awesome-stock",
+ "seed": 3,
+ "episodes": 155,
+ "alert_series": 64,
+ "rules_that_fired": 23,
+ "short_under_5m": 63,
+ "refires_within_30m": 56,
+ "median_episode_min": 6.5,
+ "by_class": {
+  "noise": 66,
+  "unexplained": 1,
+  "incident": 11,
+  "ticket": 77
+ },
+ "by_kind": {
+  "conntrack_high": 42,
+  "nightly_batch": 35,
+  "hpa_at_max": 28,
+  "patch_reboot": 18,
+  "outage_a": 6,
+  "db_backup": 6,
+  "disk_fill": 5,
+  "job_failed": 5,
+  "scrape_gap": 4,
+  "oom_kill": 2,
+  "ksm_restart": 2,
+  "cpu_steal": 1,
+  "unexplained": 1
+ },
+ "chat_messages": 64,
+ "chat_with_incident": 6,
+ "chat_by_kind": {
+  "conntrack_high": 26,
+  "nightly_batch": 21,
+  "db_backup": 6,
+  "disk_fill": 5,
+  "hpa_at_max": 3,
+  "oom_kill": 2,
+  "ksm_restart": 2,
+  "job_failed": 1,
+  "cpu_steal": 1,
+  "outage_a": 1
+ },
+ "pager_notifications": 29,
+ "pages": 12,
+ "pages_actionable": 1,
+ "pages_night": 12,
+ "pages_closed_within_15m": 11,
+ "page_kinds": {
+  "patch_reboot": 6,
+  "scrape_gap": 4,
+  "job_failed": 1,
+  "disk_fill": 1
+ },
+ "detection": {
+  "outage_a": {
+   "start": 1796822550,
+   "end": 1796825490,
+   "impact_start": 1796822580,
+   "alert_series": 6,
+   "alertnames": {
+    "KubernetesContainerOomKiller": 3,
+    "KubernetesPodCrashLooping": 3
+   },
+   "first_page_after_impact_min": null,
+   "first_chat_after_impact_min": 9.5,
+   "first_page_min": null,
+   "first_page_opened_incident": null,
+   "first_page_alerts": null,
+   "first_chat_min": 10.0,
+   "pager_notifications": 0,
+   "chat_notifications": 1
+  },
+  "outage_b": {
+   "start": 1797021000,
+   "end": 1797023250,
+   "impact_start": 1797021030,
+   "alert_series": 0,
+   "alertnames": {},
+   "first_page_after_impact_min": null,
+   "first_chat_after_impact_min": null,
+   "first_page_min": null,
+   "first_page_opened_incident": null,
+   "first_page_alerts": null,
+   "first_chat_min": null,
+   "pager_notifications": 0,
+   "chat_notifications": 0
+  },
+  "disk_fill": {
+   "start": 1796813880,
+   "end": 1796896980,
+   "impact_start": null,
+   "alert_series": 2,
+   "alertnames": {
+    "HostDiskMayFillIn24Hours": 4,
+    "KubernetesNodeDiskPressure": 1
+   },
+   "first_page_after_impact_min": 1188.0,
+   "first_chat_after_impact_min": 163.0,
+   "first_page_min": 1188.0,
+   "first_page_opened_incident": true,
+   "first_page_alerts": [
+    "KubernetesNodeDiskPressure"
+   ],
+   "first_chat_min": 163.0,
+   "pager_notifications": 1,
+   "chat_notifications": 5
+  }
+ },
+ "per_rule": {
+  "HostConntrackLimit|warning": {
+   "episodes": 42,
+   "series": 3,
+   "short_under_5m": 17,
+   "refires": 29,
+   "kinds": {
+    "conntrack_high": 42
+   }
+  },
+  "KubernetesHpaScaleMaximum|info": {
+   "episodes": 23,
+   "series": 2,
+   "short_under_5m": 6,
+   "refires": 15,
+   "kinds": {
+    "hpa_at_max": 23
+   }
+  },
+  "PrometheusTargetMissing|critical": {
+   "episodes": 15,
+   "series": 15,
+   "short_under_5m": 15,
+   "refires": 0,
+   "kinds": {
+    "patch_reboot": 15
+   }
+  },
+  "HostContextSwitchingHigh|warning": {
+   "episodes": 9,
+   "series": 3,
+   "short_under_5m": 1,
+   "refires": 3,
+   "kinds": {
+    "nightly_batch": 9
+   }
+  },
+  "HostCpuHighIowait|warning": {
+   "episodes": 8,
+   "series": 3,
+   "short_under_5m": 2,
+   "refires": 2,
+   "kinds": {
+    "nightly_batch": 8
+   }
+  },
+  "HostHighCpuLoad|warning": {
+   "episodes": 6,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 6
+   }
+  },
+  "HostUnusualDiskIo|warning": {
+   "episodes": 6,
+   "series": 2,
+   "short_under_5m": 3,
+   "refires": 1,
+   "kinds": {
+    "nightly_batch": 6
+   }
+  },
+  "KubernetesVolumeFullInFourDays|warning": {
+   "episodes": 6,
+   "series": 2,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "db_backup": 6
+   }
+  },
+  "HostCpuLoadSaturation|warning": {
+   "episodes": 5,
+   "series": 3,
+   "short_under_5m": 2,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 5
+   }
+  },
+  "KubernetesContainerOomKiller|warning": {
+   "episodes": 5,
+   "series": 5,
+   "short_under_5m": 3,
+   "refires": 0,
+   "kinds": {
+    "outage_a": 3,
+    "oom_kill": 1,
+    "ksm_restart": 1
+   }
+  },
+  "KubernetesHpaScaleInability|warning": {
+   "episodes": 5,
+   "series": 1,
+   "short_under_5m": 3,
+   "refires": 4,
+   "kinds": {
+    "hpa_at_max": 5
+   }
+  },
+  "HostDiskMayFillIn24Hours|warning": {
+   "episodes": 4,
+   "series": 1,
+   "short_under_5m": 1,
+   "refires": 2,
+   "kinds": {
+    "disk_fill": 4
+   }
+  },
+  "PrometheusTargetFlapping|critical": {
+   "episodes": 4,
+   "series": 4,
+   "short_under_5m": 2,
+   "refires": 0,
+   "kinds": {
+    "scrape_gap": 4
+   }
+  },
+  "HostRebooted|info": {
+   "episodes": 3,
+   "series": 3,
+   "short_under_5m": 3,
+   "refires": 0,
+   "kinds": {
+    "patch_reboot": 3
+   }
+  },
+  "KubernetesPodNotHealthy|critical": {
+   "episodes": 3,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "job_failed": 3
+   }
+  },
+  "KubernetesPodCrashLooping|warning": {
+   "episodes": 3,
+   "series": 3,
+   "short_under_5m": 3,
+   "refires": 0,
+   "kinds": {
+    "outage_a": 3
+   }
+  },
+  "HostOomKillDetected|warning": {
+   "episodes": 2,
+   "series": 2,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "oom_kill": 1,
+    "ksm_restart": 1
+   }
+  },
+  "HostCpuStealNoisyNeighbor|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "cpu_steal": 1
+   }
+  },
+  "HostCpuIsUnderutilized|info": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "unexplained": 1
+   }
+  },
+  "HostDiskIoSaturation|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 1,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 1
+   }
+  },
+  "KubernetesNodeDiskPressure|critical": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 1,
+   "refires": 0,
+   "kinds": {
+    "disk_fill": 1
+   }
+  },
+  "KubernetesCronjobFailing|critical": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "job_failed": 1
+   }
+  },
+  "KubernetesJobFailed|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "job_failed": 1
+   }
+  }
+ },
+ "incidents": [
+  {
+   "t": 1796609970.0,
+   "group": [
+    [
+     "namespace",
+     "batch"
+    ]
+   ],
+   "close": 1796695470.0,
+   "updates": 5,
+   "kinds": [
+    "job_failed"
+   ],
+   "first_kinds": [
+    "job_failed"
+   ],
+   "actionable": false,
+   "night": true,
+   "alerts": [
+    "KubernetesCronjobFailing",
+    "KubernetesPodNotHealthy"
+   ]
+  },
+  {
+   "t": 1796699220.0,
+   "group": [
+    [
+     "namespace",
+     "kube-system"
+    ]
+   ],
+   "close": 1796699520.0,
+   "updates": 0,
+   "kinds": [
+    "patch_reboot"
+   ],
+   "first_kinds": [
+    "patch_reboot"
+   ],
+   "actionable": false,
+   "night": true,
+   "alerts": [
+    "PrometheusTargetMissing"
+   ]
+  },
+  {
+   "t": 1796699220.0,
+   "group": [
+    [
+     "namespace",
+     "monitoring"
+    ]
+   ],
+   "close": 1796699520.0,
+   "updates": 0,
+   "kinds": [
+    "patch_reboot"
+   ],
+   "first_kinds": [
+    "patch_reboot"
+   ],
+   "actionable": false,
+   "night": true,
+   "alerts": [
+    "PrometheusTargetMissing"
+   ]
+  },
+  {
+   "t": 1796700330.0,
+   "group": [
+    [
+     "namespace",
+     "kube-system"
+    ]
+   ],
+   "close": 1796700630.0,
+   "updates": 0,
+   "kinds": [
+    "patch_reboot"
+   ],
+   "first_kinds": [
+    "patch_reboot"
+   ],
+   "actionable": false,
+   "night": true,
+   "alerts": [
+    "PrometheusTargetMissing"
+   ]
+  },
+  {
+   "t": 1796700330.0,
+   "group": [
+    [
+     "namespace",
+     "monitoring"
+    ]
+   ],
+   "close": 1796700630.0,
+   "updates": 0,
+   "kinds": [
+    "patch_reboot"
+   ],
+   "first_kinds": [
+    "patch_reboot"
+   ],
+   "actionable": false,
+   "night": true,
+   "alerts": [
+    "PrometheusTargetMissing"
+   ]
+  },
+  {
+   "t": 1796701470.0,
+   "group": [
+    [
+     "namespace",
+     "kube-system"
+    ]
+   ],
+   "close": 1796701770.0,
+   "updates": 0,
+   "kinds": [
+    "patch_reboot"
+   ],
+   "first_kinds": [
+    "patch_reboot"
+   ],
+   "actionable": false,
+   "night": true,
+   "alerts": [
+    "PrometheusTargetMissing"
+   ]
+  },
+  {
+   "t": 1796701470.0,
+   "group": [
+    [
+     "namespace",
+     "monitoring"
+    ]
+   ],
+   "close": 1796701770.0,
+   "updates": 0,
+   "kinds": [
+    "patch_reboot"
+   ],
+   "first_kinds": [
+    "patch_reboot"
+   ],
+   "actionable": false,
+   "night": true,
+   "alerts": [
+    "PrometheusTargetMissing"
+   ]
+  },
+  {
+   "t": 1796782950.0,
+   "group": [
+    [
+     "namespace",
+     "kube-system"
+    ]
+   ],
+   "close": 1796783550.0,
+   "updates": 0,
+   "kinds": [
+    "scrape_gap"
+   ],
+   "first_kinds": [
+    "scrape_gap"
+   ],
+   "actionable": false,
+   "night": true,
+   "alerts": [
+    "PrometheusTargetFlapping"
+   ]
+  },
+  {
+   "t": 1796869230.0,
+   "group": [
+    [
+     "namespace",
+     "monitoring"
+    ]
+   ],
+   "close": 1796869530.0,
+   "updates": 0,
+   "kinds": [
+    "scrape_gap"
+   ],
+   "first_kinds": [
+    "scrape_gap"
+   ],
+   "actionable": false,
+   "night": true,
+   "alerts": [
+    "PrometheusTargetFlapping"
+   ]
+  },
+  {
+   "t": 1796885160.0,
+   "group": [
+    [
+     "namespace",
+     "monitoring"
+    ]
+   ],
+   "close": 1796885460.0,
+   "updates": 0,
+   "kinds": [
+    "disk_fill"
+   ],
+   "first_kinds": [
+    "disk_fill"
+   ],
+   "actionable": true,
+   "night": true,
+   "alerts": [
+    "KubernetesNodeDiskPressure"
+   ]
+  },
+  {
+   "t": 1797041550.0,
+   "group": [
+    [
+     "namespace",
+     "monitoring"
+    ]
+   ],
+   "close": 1797041850.0,
+   "updates": 0,
+   "kinds": [
+    "scrape_gap"
+   ],
+   "first_kinds": [
+    "scrape_gap"
+   ],
+   "actionable": false,
+   "night": true,
+   "alerts": [
+    "PrometheusTargetFlapping"
+   ]
+  },
+  {
+   "t": 1797127590.0,
+   "group": [
+    [
+     "namespace",
+     "kube-system"
+    ]
+   ],
+   "close": 1797127890.0,
+   "updates": 0,
+   "kinds": [
+    "scrape_gap"
+   ],
+   "first_kinds": [
+    "scrape_gap"
+   ],
+   "actionable": false,
+   "night": true,
+   "alerts": [
+    "PrometheusTargetFlapping"
+   ]
+  }
+ ]
+}

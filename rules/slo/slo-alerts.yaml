@@ -1,0 +1,75 @@
+groups:
+- name: slo-burn-rate
+  rules:
+  - alert: CheckoutAvailabilityBudgetBurn
+    expr: '(slo:sli_error:ratio_rate1h{slo="checkout-availability"} > (14.4 * 0.005) and slo:sli_error:ratio_rate5m{slo="checkout-availability"} > (14.4 * 0.005))
+
+      or
+
+      (slo:sli_error:ratio_rate6h{slo="checkout-availability"} > (6 * 0.005) and slo:sli_error:ratio_rate30m{slo="checkout-availability"} > (6 * 0.005))'
+    labels:
+      severity: critical
+      slo: checkout-availability
+      namespace: shop
+    annotations:
+      summary: 'checkout-availability: error budget burning fast (objective 0.995)'
+  - alert: CheckoutAvailabilityBudgetBurn
+    expr: '(slo:sli_error:ratio_rate1d{slo="checkout-availability"} > (3 * 0.005) and slo:sli_error:ratio_rate2h{slo="checkout-availability"} > (3 * 0.005))
+
+      or
+
+      (slo:sli_error:ratio_rate3d{slo="checkout-availability"} > (1 * 0.005) and slo:sli_error:ratio_rate6h{slo="checkout-availability"} > (1 * 0.005))'
+    labels:
+      severity: warning
+      slo: checkout-availability
+      namespace: shop
+    annotations:
+      summary: 'checkout-availability: error budget burning slowly (objective 0.995)'
+  - alert: CheckoutLatencyBudgetBurn
+    expr: '(slo:sli_error:ratio_rate1h{slo="checkout-latency"} > (14.4 * 0.01) and slo:sli_error:ratio_rate5m{slo="checkout-latency"} > (14.4 * 0.01))
+
+      or
+
+      (slo:sli_error:ratio_rate6h{slo="checkout-latency"} > (6 * 0.01) and slo:sli_error:ratio_rate30m{slo="checkout-latency"} > (6 * 0.01))'
+    labels:
+      severity: critical
+      slo: checkout-latency
+      namespace: shop
+    annotations:
+      summary: 'checkout-latency: error budget burning fast (objective 0.99)'
+  - alert: CheckoutLatencyBudgetBurn
+    expr: '(slo:sli_error:ratio_rate1d{slo="checkout-latency"} > (3 * 0.01) and slo:sli_error:ratio_rate2h{slo="checkout-latency"} > (3 * 0.01))
+
+      or
+
+      (slo:sli_error:ratio_rate3d{slo="checkout-latency"} > (1 * 0.01) and slo:sli_error:ratio_rate6h{slo="checkout-latency"} > (1 * 0.01))'
+    labels:
+      severity: warning
+      slo: checkout-latency
+      namespace: shop
+    annotations:
+      summary: 'checkout-latency: error budget burning slowly (objective 0.99)'
+  - alert: BrowseAvailabilityBudgetBurn
+    expr: '(slo:sli_error:ratio_rate1h{slo="browse-availability"} > (14.4 * 0.005) and slo:sli_error:ratio_rate5m{slo="browse-availability"} > (14.4 * 0.005))
+
+      or
+
+      (slo:sli_error:ratio_rate6h{slo="browse-availability"} > (6 * 0.005) and slo:sli_error:ratio_rate30m{slo="browse-availability"} > (6 * 0.005))'
+    labels:
+      severity: critical
+      slo: browse-availability
+      namespace: shop
+    annotations:
+      summary: 'browse-availability: error budget burning fast (objective 0.995)'
+  - alert: BrowseAvailabilityBudgetBurn
+    expr: '(slo:sli_error:ratio_rate1d{slo="browse-availability"} > (3 * 0.005) and slo:sli_error:ratio_rate2h{slo="browse-availability"} > (3 * 0.005))
+
+      or
+
+      (slo:sli_error:ratio_rate3d{slo="browse-availability"} > (1 * 0.005) and slo:sli_error:ratio_rate6h{slo="browse-availability"} > (1 * 0.005))'
+    labels:
+      severity: warning
+      slo: browse-availability
+      namespace: shop
+    annotations:
+      summary: 'browse-availability: error budget burning slowly (objective 0.995)'

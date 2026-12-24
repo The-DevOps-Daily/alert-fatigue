@@ -1,0 +1,27 @@
+groups:
+- name: slo-sli-long
+  rules:
+  - record: slo:sli_error:ratio_rate1d
+    expr: avg_over_time(slo:sli_error:ratio_rate5m{slo="checkout-availability"}[1d])
+    labels:
+      slo: checkout-availability
+  - record: slo:sli_error:ratio_rate3d
+    expr: avg_over_time(slo:sli_error:ratio_rate5m{slo="checkout-availability"}[3d])
+    labels:
+      slo: checkout-availability
+  - record: slo:sli_error:ratio_rate1d
+    expr: avg_over_time(slo:sli_error:ratio_rate5m{slo="checkout-latency"}[1d])
+    labels:
+      slo: checkout-latency
+  - record: slo:sli_error:ratio_rate3d
+    expr: avg_over_time(slo:sli_error:ratio_rate5m{slo="checkout-latency"}[3d])
+    labels:
+      slo: checkout-latency
+  - record: slo:sli_error:ratio_rate1d
+    expr: avg_over_time(slo:sli_error:ratio_rate5m{slo="browse-availability"}[1d])
+    labels:
+      slo: browse-availability
+  - record: slo:sli_error:ratio_rate3d
+    expr: avg_over_time(slo:sli_error:ratio_rate5m{slo="browse-availability"}[3d])
+    labels:
+      slo: browse-availability

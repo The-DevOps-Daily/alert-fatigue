@@ -1,0 +1,324 @@
+{
+ "config": "awesome-slo",
+ "seed": 3,
+ "episodes": 77,
+ "alert_series": 37,
+ "rules_that_fired": 21,
+ "short_under_5m": 0,
+ "refires_within_30m": 7,
+ "median_episode_min": 29.5,
+ "by_class": {
+  "noise": 38,
+  "unexplained": 1,
+  "incident": 4,
+  "ticket": 34
+ },
+ "by_kind": {
+  "nightly_batch": 28,
+  "conntrack_high": 19,
+  "hpa_at_max": 8,
+  "db_backup": 6,
+  "job_failed": 5,
+  "disk_fill": 2,
+  "oom_kill": 2,
+  "ksm_restart": 2,
+  "outage_b": 2,
+  "cpu_steal": 1,
+  "unexplained": 1,
+  "scrape_gap": 1
+ },
+ "chat_messages": 47,
+ "chat_with_incident": 5,
+ "chat_by_kind": {
+  "nightly_batch": 14,
+  "conntrack_high": 14,
+  "db_backup": 6,
+  "job_failed": 5,
+  "disk_fill": 5,
+  "oom_kill": 3,
+  "ksm_restart": 2,
+  "cpu_steal": 1,
+  "scrape_gap": 1,
+  "hpa_at_max": 1
+ },
+ "pager_notifications": 3,
+ "pages": 1,
+ "pages_actionable": 1,
+ "pages_night": 0,
+ "pages_closed_within_15m": 0,
+ "page_kinds": {
+  "outage_b": 1
+ },
+ "detection": {
+  "outage_a": {
+   "start": 1796822550,
+   "end": 1796825490,
+   "impact_start": 1796822580,
+   "alert_series": 0,
+   "alertnames": {},
+   "first_page_after_impact_min": null,
+   "first_chat_after_impact_min": null,
+   "first_page_min": null,
+   "first_page_opened_incident": null,
+   "first_page_alerts": null,
+   "first_chat_min": null,
+   "pager_notifications": 0,
+   "chat_notifications": 0
+  },
+  "outage_b": {
+   "start": 1797021000,
+   "end": 1797023250,
+   "impact_start": 1797021030,
+   "alert_series": 2,
+   "alertnames": {
+    "CheckoutAvailabilityBudgetBurn": 1,
+    "CheckoutLatencyBudgetBurn": 1
+   },
+   "first_page_after_impact_min": 19.0,
+   "first_chat_after_impact_min": null,
+   "first_page_min": 19.5,
+   "first_page_opened_incident": true,
+   "first_page_alerts": [
+    "CheckoutAvailabilityBudgetBurn"
+   ],
+   "first_chat_min": null,
+   "pager_notifications": 2,
+   "chat_notifications": 0
+  },
+  "disk_fill": {
+   "start": 1796813880,
+   "end": 1796896980,
+   "impact_start": null,
+   "alert_series": 1,
+   "alertnames": {
+    "HostDiskMayFillIn24Hours": 2
+   },
+   "first_page_after_impact_min": null,
+   "first_chat_after_impact_min": 166.0,
+   "first_page_min": null,
+   "first_page_opened_incident": null,
+   "first_page_alerts": null,
+   "first_chat_min": 166.0,
+   "pager_notifications": 0,
+   "chat_notifications": 5
+  }
+ },
+ "per_rule": {
+  "HostConntrackLimit|warning": {
+   "episodes": 19,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 6,
+   "kinds": {
+    "conntrack_high": 19
+   }
+  },
+  "KubernetesHpaScaleMaximum|info": {
+   "episodes": 7,
+   "series": 2,
+   "short_under_5m": 0,
+   "refires": 1,
+   "kinds": {
+    "hpa_at_max": 7
+   }
+  },
+  "HostHighCpuLoad|warning": {
+   "episodes": 6,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 6
+   }
+  },
+  "HostContextSwitchingHigh|warning": {
+   "episodes": 6,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 6
+   }
+  },
+  "KubernetesVolumeFullInFourDays|warning": {
+   "episodes": 6,
+   "series": 2,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "db_backup": 6
+   }
+  },
+  "HostCpuHighIowait|warning": {
+   "episodes": 5,
+   "series": 2,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 5
+   }
+  },
+  "HostCpuLoadSaturation|warning": {
+   "episodes": 5,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 5
+   }
+  },
+  "HostUnusualDiskIo|warning": {
+   "episodes": 5,
+   "series": 2,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 5
+   }
+  },
+  "KubernetesPodNotHealthy|warning": {
+   "episodes": 3,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "job_failed": 3
+   }
+  },
+  "HostDiskMayFillIn24Hours|warning": {
+   "episodes": 2,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "disk_fill": 2
+   }
+  },
+  "HostOomKillDetected|warning": {
+   "episodes": 2,
+   "series": 2,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "oom_kill": 1,
+    "ksm_restart": 1
+   }
+  },
+  "KubernetesContainerOomKiller|warning": {
+   "episodes": 2,
+   "series": 2,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "oom_kill": 1,
+    "ksm_restart": 1
+   }
+  },
+  "HostCpuStealNoisyNeighbor|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "cpu_steal": 1
+   }
+  },
+  "HostCpuIsUnderutilized|info": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "unexplained": 1
+   }
+  },
+  "HostDiskIoSaturation|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 1
+   }
+  },
+  "KubernetesCronjobFailing|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "job_failed": 1
+   }
+  },
+  "KubernetesJobFailed|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "job_failed": 1
+   }
+  },
+  "KubernetesHpaScaleInability|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "hpa_at_max": 1
+   }
+  },
+  "PrometheusTargetFlapping|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "scrape_gap": 1
+   }
+  },
+  "CheckoutAvailabilityBudgetBurn|critical": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "outage_b": 1
+   }
+  },
+  "CheckoutLatencyBudgetBurn|critical": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "outage_b": 1
+   }
+  }
+ },
+ "incidents": [
+  {
+   "t": 1797022170.0,
+   "group": [
+    [
+     "namespace",
+     "shop"
+    ]
+   ],
+   "close": 1797023370.0,
+   "updates": 1,
+   "kinds": [
+    "outage_b"
+   ],
+   "first_kinds": [
+    "outage_b"
+   ],
+   "actionable": true,
+   "night": false,
+   "alerts": [
+    "CheckoutAvailabilityBudgetBurn",
+    "CheckoutLatencyBudgetBurn"
+   ]
+  }
+ ]
+}

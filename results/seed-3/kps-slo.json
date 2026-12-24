@@ -1,0 +1,183 @@
+{
+ "config": "kps-slo",
+ "seed": 3,
+ "episodes": 47,
+ "alert_series": 15,
+ "rules_that_fired": 7,
+ "short_under_5m": 0,
+ "refires_within_30m": 10,
+ "median_episode_min": 88.0,
+ "by_class": {
+  "ticket": 41,
+  "incident": 3,
+  "noise": 3
+ },
+ "by_kind": {
+  "conntrack_high": 21,
+  "cpu_throttling": 19,
+  "nightly_batch": 3,
+  "outage_b": 2,
+  "job_failed": 1,
+  "disk_fill": 1
+ },
+ "chat_messages": 22,
+ "chat_with_incident": 1,
+ "chat_by_kind": {
+  "conntrack_high": 17,
+  "nightly_batch": 3,
+  "job_failed": 1,
+  "disk_fill": 1
+ },
+ "pager_notifications": 3,
+ "pages": 1,
+ "pages_actionable": 1,
+ "pages_night": 0,
+ "pages_closed_within_15m": 0,
+ "page_kinds": {
+  "outage_b": 1
+ },
+ "detection": {
+  "outage_a": {
+   "start": 1796822550,
+   "end": 1796825490,
+   "impact_start": 1796822580,
+   "alert_series": 0,
+   "alertnames": {},
+   "first_page_after_impact_min": null,
+   "first_chat_after_impact_min": null,
+   "first_page_min": null,
+   "first_page_opened_incident": null,
+   "first_page_alerts": null,
+   "first_chat_min": null,
+   "pager_notifications": 0,
+   "chat_notifications": 0
+  },
+  "outage_b": {
+   "start": 1797021000,
+   "end": 1797023250,
+   "impact_start": 1797021030,
+   "alert_series": 2,
+   "alertnames": {
+    "CheckoutAvailabilityBudgetBurn": 1,
+    "CheckoutLatencyBudgetBurn": 1
+   },
+   "first_page_after_impact_min": 19.0,
+   "first_chat_after_impact_min": null,
+   "first_page_min": 19.5,
+   "first_page_opened_incident": true,
+   "first_page_alerts": [
+    "CheckoutAvailabilityBudgetBurn"
+   ],
+   "first_chat_min": null,
+   "pager_notifications": 2,
+   "chat_notifications": 0
+  },
+  "disk_fill": {
+   "start": 1796813880,
+   "end": 1796896980,
+   "impact_start": null,
+   "alert_series": 1,
+   "alertnames": {
+    "NodeFilesystemSpaceFillingUp": 1
+   },
+   "first_page_after_impact_min": null,
+   "first_chat_after_impact_min": 1061.5,
+   "first_page_min": null,
+   "first_page_opened_incident": null,
+   "first_page_alerts": null,
+   "first_chat_min": 1061.5,
+   "pager_notifications": 0,
+   "chat_notifications": 1
+  }
+ },
+ "per_rule": {
+  "NodeHighNumberConntrackEntriesUsed|warning": {
+   "episodes": 21,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 5,
+   "kinds": {
+    "conntrack_high": 21
+   }
+  },
+  "CPUThrottlingHigh|info": {
+   "episodes": 19,
+   "series": 6,
+   "short_under_5m": 0,
+   "refires": 5,
+   "kinds": {
+    "cpu_throttling": 19
+   }
+  },
+  "NodeSystemSaturation|warning": {
+   "episodes": 3,
+   "series": 2,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 3
+   }
+  },
+  "KubeJobFailed|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "job_failed": 1
+   }
+  },
+  "NodeFilesystemSpaceFillingUp|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "disk_fill": 1
+   }
+  },
+  "CheckoutAvailabilityBudgetBurn|critical": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "outage_b": 1
+   }
+  },
+  "CheckoutLatencyBudgetBurn|critical": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "outage_b": 1
+   }
+  }
+ },
+ "incidents": [
+  {
+   "t": 1797022170.0,
+   "group": [
+    [
+     "namespace",
+     "shop"
+    ]
+   ],
+   "close": 1797023370.0,
+   "updates": 1,
+   "kinds": [
+    "outage_b"
+   ],
+   "first_kinds": [
+    "outage_b"
+   ],
+   "actionable": true,
+   "night": false,
+   "alerts": [
+    "CheckoutAvailabilityBudgetBurn",
+    "CheckoutLatencyBudgetBurn"
+   ]
+  }
+ ]
+}

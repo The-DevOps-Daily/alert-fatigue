@@ -1,0 +1,3498 @@
+{
+ "seed": 4,
+ "t0": 1796428800,
+ "week_start": 1796601600,
+ "week_end": 1797206400,
+ "step": 30,
+ "scenario": {
+  "seed": 4,
+  "day_factor": [
+   1.2300696369503288,
+   1.0789646434850266,
+   1.2416852969976966,
+   0.9282926083634608,
+   1.1125745411982604,
+   1.0317703045320454,
+   1.1806654224450326,
+   0.96108473565041,
+   1.2050723459656798
+  ],
+  "base_checkout_rps": 40.0,
+  "batch": [
+   {
+    "start": 245,
+    "dur": 49,
+    "cpu": 3.1443970221835302,
+    "iowait": 0.16834200763164942,
+    "load_extra": 5.9366119997244855,
+    "tmp_gb": 8.218354755914572,
+    "io_util": 0.9360197911923056,
+    "queue": 11.290263877654194,
+    "fail": false
+   },
+   {
+    "start": 3121,
+    "dur": 53,
+    "cpu": 3.363891796451794,
+    "iowait": 0.19142055186937512,
+    "load_extra": 4.662629667863014,
+    "tmp_gb": 6.800374532710158,
+    "io_util": 0.7240404194534185,
+    "queue": 6.936198339561148,
+    "fail": false
+   },
+   {
+    "start": 6003,
+    "dur": 62,
+    "cpu": 3.0799499198578038,
+    "iowait": 0.0835656720167324,
+    "load_extra": 4.088348008845791,
+    "tmp_gb": 9.847025543790169,
+    "io_util": 0.9225981740408039,
+    "queue": 7.820158006470458,
+    "fail": false
+   },
+   {
+    "start": 8882,
+    "dur": 62,
+    "cpu": 3.193380227689981,
+    "iowait": 0.1513701297400289,
+    "load_extra": 3.9041556419016077,
+    "tmp_gb": 7.30188015853197,
+    "io_util": 0.8116484201197522,
+    "queue": 9.706304830917437,
+    "fail": true
+   },
+   {
+    "start": 11761,
+    "dur": 48,
+    "cpu": 3.0894520479215273,
+    "iowait": 0.07560947291694123,
+    "load_extra": 2.885406639423149,
+    "tmp_gb": 11.77504446795827,
+    "io_util": 0.8979003732343016,
+    "queue": 5.822918261947792,
+    "fail": false
+   },
+   {
+    "start": 14644,
+    "dur": 37,
+    "cpu": 3.532045760992138,
+    "iowait": 0.13057562768211534,
+    "load_extra": 5.281071214071775,
+    "tmp_gb": 7.655629545391041,
+    "io_util": 0.6692557159305805,
+    "queue": 5.480437189118305,
+    "fail": false
+   },
+   {
+    "start": 17526,
+    "dur": 48,
+    "cpu": 3.199754192425597,
+    "iowait": 0.19339683950280895,
+    "load_extra": 5.612782353402952,
+    "tmp_gb": 8.37006306156081,
+    "io_util": 0.638311063878066,
+    "queue": 10.070479361350381,
+    "fail": false
+   },
+   {
+    "start": 20401,
+    "dur": 46,
+    "cpu": 3.50114705374662,
+    "iowait": 0.187646362224898,
+    "load_extra": 2.9339050746466073,
+    "tmp_gb": 6.472320903063929,
+    "io_util": 0.8544773743061922,
+    "queue": 8.217780653960236,
+    "fail": false
+   },
+   {
+    "start": 23281,
+    "dur": 50,
+    "cpu": 2.857134577660173,
+    "iowait": 0.15501309807842203,
+    "load_extra": 4.106901823864225,
+    "tmp_gb": 10.227887186640093,
+    "io_util": 0.5396762178543105,
+    "queue": 8.448150233012537,
+    "fail": false
+   }
+  ],
+  "failed_job_cleanup": 9900,
+  "backup": [
+   {
+    "start": 121,
+    "gb": 3.998617131987216
+   },
+   {
+    "start": 3001,
+    "gb": 4.268173052717539
+   },
+   {
+    "start": 5882,
+    "gb": 4.234229514182444
+   },
+   {
+    "start": 8760,
+    "gb": 3.450283202022467
+   },
+   {
+    "start": 11640,
+    "gb": 3.766595699627599
+   },
+   {
+    "start": 14522,
+    "gb": 3.224683885525077
+   },
+   {
+    "start": 17403,
+    "gb": 3.974713512586076
+   },
+   {
+    "start": 20282,
+    "gb": 4.194931682005635
+   },
+   {
+    "start": 23164,
+    "gb": 4.177729933316797
+   }
+  ],
+  "outage_a": {
+   "start": 16044,
+   "crash_after": 14,
+   "err_rate": 0.3070769729673324,
+   "rollback": 16138
+  },
+  "deploys": [
+   {
+    "step": 7506,
+    "service": "cart",
+    "kind": "normal"
+   },
+   {
+    "step": 9993,
+    "service": "frontend",
+    "kind": "normal"
+   },
+   {
+    "step": 10000,
+    "service": "checkout",
+    "kind": "normal"
+   },
+   {
+    "step": 10430,
+    "service": "catalog",
+    "kind": "normal"
+   },
+   {
+    "step": 12875,
+    "service": "cart",
+    "kind": "normal"
+   },
+   {
+    "step": 12949,
+    "service": "payments-api",
+    "kind": "normal"
+   },
+   {
+    "step": 13082,
+    "service": "frontend",
+    "kind": "normal"
+   },
+   {
+    "step": 13129,
+    "service": "payments-api",
+    "kind": "normal"
+   },
+   {
+    "step": 15588,
+    "service": "payments-api",
+    "kind": "normal"
+   },
+   {
+    "step": 15820,
+    "service": "frontend",
+    "kind": "normal"
+   },
+   {
+    "step": 16044,
+    "service": "checkout",
+    "kind": "bad"
+   },
+   {
+    "step": 16138,
+    "service": "checkout",
+    "kind": "rollback"
+   },
+   {
+    "step": 16220,
+    "service": "catalog",
+    "kind": "normal"
+   },
+   {
+    "step": 16280,
+    "service": "payments-api",
+    "kind": "normal"
+   },
+   {
+    "step": 16341,
+    "service": "checkout",
+    "kind": "normal"
+   },
+   {
+    "step": 18441,
+    "service": "catalog",
+    "kind": "slow_pull",
+    "pull_steps": 10
+   }
+  ],
+  "outage_b": {
+   "start": 19652,
+   "end": 19755,
+   "err": 0.20876791958292856,
+   "slow": 0.2626075197371631
+  },
+  "disk_fill": {
+   "node": 2,
+   "start": 12939,
+   "gb_per_h": 2.041452122976958,
+   "fix": 15563,
+   "image_gc_gb": 7.352659757312733
+  },
+  "patch": {
+   "start": 11881,
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "down": [
+    8,
+    7,
+    8
+   ]
+  },
+  "ksm_restart": 16210,
+  "oom": 22713,
+  "steal": {
+   "node": 0,
+   "start": 12442,
+   "dur": 22,
+   "pct": 10.817369565732879
+  },
+  "conntrack_factor": 1.2395356972269258,
+  "cart_demand": 1.0893502211897832,
+  "scrape_fail_p": 0.00015
+ },
+ "events": [
+  {
+   "kind": "outage_a",
+   "cls": "incident",
+   "start": 1796910120,
+   "end": 1796913180,
+   "objects": [
+    "deployment=checkout",
+    "horizontalpodautoscaler=checkout",
+    "job=frontend",
+    "pod=checkout-hrr2krbr4t-6jngv",
+    "pod=checkout-hrr2krbr4t-6xft5",
+    "pod=checkout-hrr2krbr4t-9hlw4",
+    "pod=checkout-mlx8f4ztkl-68n5x",
+    "pod=checkout-mlx8f4ztkl-c2mp5",
+    "pod=checkout-mlx8f4ztkl-wbglx",
+    "poddisruptionbudget=checkout",
+    "replicaset=checkout-hrr2krbr4t",
+    "replicaset=checkout-mlx8f4ztkl",
+    "service=checkout",
+    "slo=checkout-availability",
+    "slo=checkout-latency"
+   ],
+   "note": "bad checkout release: 500s on part of checkout, leaks memory until OOM-killed, rolled back",
+   "impact_start": 1796910150
+  },
+  {
+   "kind": "outage_b",
+   "cls": "incident",
+   "start": 1797018360,
+   "end": 1797021450,
+   "objects": [
+    "job=frontend",
+    "slo=checkout-availability",
+    "slo=checkout-latency"
+   ],
+   "note": "payment dependency degraded: 5xx and slow checkout, no pod or node signal",
+   "impact_start": 1797018390
+  },
+  {
+   "kind": "disk_fill",
+   "cls": "incident",
+   "start": 1796816970,
+   "end": 1796896290,
+   "objects": [
+    "instance=10.0.0.13:10249",
+    "instance=10.0.0.13:10250",
+    "instance=10.0.0.13:9100",
+    "node=node-c",
+    "pod=catalog-d8xj5dskkb-xhk2f",
+    "pod=frontend-hqkjdzhdwq-lvttj",
+    "pod=payments-api-wxwcngg77j-l26rn"
+   ],
+   "note": "debug logs fill / on node-c; image GC, then evictions; fixed next morning"
+  },
+  {
+   "kind": "patch_reboot",
+   "cls": "noise",
+   "start": 1796785230,
+   "end": 1796785800,
+   "objects": [
+    "daemonset=kps-prometheus-node-exporter",
+    "daemonset=kube-proxy",
+    "instance=10.0.0.12:10249",
+    "instance=10.0.0.12:10250",
+    "instance=10.0.0.12:9100",
+    "job=kube-proxy",
+    "job=kubelet",
+    "job=node-exporter",
+    "node=node-b",
+    "pod=checkout-q6wnwp658b-ngldl",
+    "pod=checkout-q6wnwp658b-pm8mn",
+    "pod=frontend-v6hcjml944-kdjqq",
+    "pod=frontend-v6hcjml944-qjzzq",
+    "pod=frontend-v6hcjml944-xwcct",
+    "pod=frontend-v6hcjml944-zrhhh",
+    "pod=kps-kube-state-metrics-wdzvvqzvdc-bxpbk",
+    "pod=kps-kube-state-metrics-wdzvvqzvdc-rfv2r",
+    "pod=kps-prometheus-node-exporter-2wbr2",
+    "pod=kube-proxy-hwct7",
+    "pod=payments-api-9p7v2vvfdg-ftdhs",
+    "pod=payments-api-9p7v2vvfdg-km98j"
+   ],
+   "note": "planned drain and reboot of node-b"
+  },
+  {
+   "kind": "patch_reboot",
+   "cls": "noise",
+   "start": 1796786400,
+   "end": 1796786940,
+   "objects": [
+    "daemonset=kps-prometheus-node-exporter",
+    "daemonset=kube-proxy",
+    "instance=10.0.0.13:10249",
+    "instance=10.0.0.13:10250",
+    "instance=10.0.0.13:9100",
+    "job=kube-proxy",
+    "job=kubelet",
+    "job=node-exporter",
+    "node=node-c",
+    "pod=cart-jxjfmmsn9j-2s6lw",
+    "pod=cart-jxjfmmsn9j-dpdmc",
+    "pod=catalog-d8xj5dskkb-pk4mw",
+    "pod=catalog-d8xj5dskkb-tpbhm",
+    "pod=checkout-q6wnwp658b-dxpvz",
+    "pod=checkout-q6wnwp658b-gm5pq",
+    "pod=checkout-q6wnwp658b-pm8mn",
+    "pod=checkout-q6wnwp658b-rtvsj",
+    "pod=frontend-v6hcjml944-5slkq",
+    "pod=frontend-v6hcjml944-zrhhh",
+    "pod=kps-kube-state-metrics-wdzvvqzvdc-k66jm",
+    "pod=kps-kube-state-metrics-wdzvvqzvdc-rfv2r",
+    "pod=kps-prometheus-node-exporter-nk78s",
+    "pod=kube-proxy-x7427",
+    "pod=nightly-report-29942040-cshsw",
+    "pod=payments-api-9p7v2vvfdg-fgcxt",
+    "pod=payments-api-9p7v2vvfdg-hg5c4",
+    "pod=payments-db-0"
+   ],
+   "note": "planned drain and reboot of node-c"
+  },
+  {
+   "kind": "patch_reboot",
+   "cls": "noise",
+   "start": 1796787540,
+   "end": 1796788110,
+   "objects": [
+    "daemonset=kps-prometheus-node-exporter",
+    "daemonset=kube-proxy",
+    "instance=10.0.0.11:10249",
+    "instance=10.0.0.11:10250",
+    "instance=10.0.0.11:9100",
+    "job=kube-proxy",
+    "job=kubelet",
+    "job=node-exporter",
+    "node=node-a",
+    "pod=cart-jxjfmmsn9j-2gtlx",
+    "pod=cart-jxjfmmsn9j-tpbpt",
+    "pod=catalog-d8xj5dskkb-mqlcw",
+    "pod=catalog-d8xj5dskkb-xhk2f",
+    "pod=checkout-q6wnwp658b-h7wfn",
+    "pod=checkout-q6wnwp658b-jp9g4",
+    "pod=coredns-zsn7khdmhv-25nkv",
+    "pod=coredns-zsn7khdmhv-6g6c8",
+    "pod=coredns-zsn7khdmhv-6kl78",
+    "pod=coredns-zsn7khdmhv-l76xc",
+    "pod=frontend-v6hcjml944-kdjqq",
+    "pod=frontend-v6hcjml944-vbp82",
+    "pod=kps-prometheus-node-exporter-n9b49",
+    "pod=kube-proxy-pbjgf",
+    "pod=nightly-report-29943481-plq6f",
+    "pod=nightly-report-29946360-rwgxm",
+    "pod=payments-api-9p7v2vvfdg-bb6f8",
+    "pod=payments-api-9p7v2vvfdg-km98j"
+   ],
+   "note": "planned drain and reboot of node-a"
+  },
+  {
+   "kind": "nightly_batch",
+   "cls": "noise",
+   "start": 1796436150,
+   "end": 1796437680,
+   "objects": [
+    "instance=10.0.0.11:10249",
+    "instance=10.0.0.11:10250",
+    "instance=10.0.0.11:9100",
+    "job_name=nightly-report-29940602",
+    "node=node-a",
+    "pod=nightly-report-29940602-86rhw"
+   ],
+   "note": "nightly report job: CPU, IO and temp files"
+  },
+  {
+   "kind": "nightly_batch",
+   "cls": "noise",
+   "start": 1796522430,
+   "end": 1796524080,
+   "objects": [
+    "instance=10.0.0.13:10249",
+    "instance=10.0.0.13:10250",
+    "instance=10.0.0.13:9100",
+    "job_name=nightly-report-29942040",
+    "node=node-c",
+    "pod=nightly-report-29942040-cshsw"
+   ],
+   "note": "nightly report job: CPU, IO and temp files"
+  },
+  {
+   "kind": "nightly_batch",
+   "cls": "noise",
+   "start": 1796608890,
+   "end": 1796610810,
+   "objects": [
+    "instance=10.0.0.11:10249",
+    "instance=10.0.0.11:10250",
+    "instance=10.0.0.11:9100",
+    "job_name=nightly-report-29943481",
+    "node=node-a",
+    "pod=nightly-report-29943481-plq6f"
+   ],
+   "note": "nightly report job: CPU, IO and temp files"
+  },
+  {
+   "kind": "nightly_batch",
+   "cls": "noise",
+   "start": 1796695260,
+   "end": 1796695530,
+   "objects": [
+    "instance=10.0.0.12:10249",
+    "instance=10.0.0.12:10250",
+    "instance=10.0.0.12:9100",
+    "job_name=nightly-report-29944921",
+    "node=node-b",
+    "pod=nightly-report-29944921-8x477"
+   ],
+   "note": "nightly report job: CPU, IO and temp files"
+  },
+  {
+   "kind": "nightly_batch",
+   "cls": "noise",
+   "start": 1796695530,
+   "end": 1796695950,
+   "objects": [
+    "instance=10.0.0.12:10249",
+    "instance=10.0.0.12:10250",
+    "instance=10.0.0.12:9100",
+    "job_name=nightly-report-29944921",
+    "node=node-b",
+    "pod=nightly-report-29944921-x9779"
+   ],
+   "note": "nightly report job: CPU, IO and temp files"
+  },
+  {
+   "kind": "nightly_batch",
+   "cls": "noise",
+   "start": 1796695950,
+   "end": 1796696280,
+   "objects": [
+    "instance=10.0.0.12:10249",
+    "instance=10.0.0.12:10250",
+    "instance=10.0.0.12:9100",
+    "job_name=nightly-report-29944921",
+    "node=node-b",
+    "pod=nightly-report-29944921-h9cpf"
+   ],
+   "note": "nightly report job: CPU, IO and temp files"
+  },
+  {
+   "kind": "nightly_batch",
+   "cls": "noise",
+   "start": 1796781630,
+   "end": 1796783130,
+   "objects": [
+    "instance=10.0.0.11:10249",
+    "instance=10.0.0.11:10250",
+    "instance=10.0.0.11:9100",
+    "job_name=nightly-report-29946360",
+    "node=node-a",
+    "pod=nightly-report-29946360-rwgxm"
+   ],
+   "note": "nightly report job: CPU, IO and temp files"
+  },
+  {
+   "kind": "nightly_batch",
+   "cls": "noise",
+   "start": 1796868120,
+   "end": 1796869290,
+   "objects": [
+    "instance=10.0.0.11:10249",
+    "instance=10.0.0.11:10250",
+    "instance=10.0.0.11:9100",
+    "job_name=nightly-report-29947802",
+    "node=node-a",
+    "pod=nightly-report-29947802-wr826"
+   ],
+   "note": "nightly report job: CPU, IO and temp files"
+  },
+  {
+   "kind": "nightly_batch",
+   "cls": "noise",
+   "start": 1796954580,
+   "end": 1796956080,
+   "objects": [
+    "instance=10.0.0.11:10249",
+    "instance=10.0.0.11:10250",
+    "instance=10.0.0.11:9100",
+    "job_name=nightly-report-29949243",
+    "node=node-a",
+    "pod=nightly-report-29949243-6wx9r"
+   ],
+   "note": "nightly report job: CPU, IO and temp files"
+  },
+  {
+   "kind": "nightly_batch",
+   "cls": "noise",
+   "start": 1797040830,
+   "end": 1797042270,
+   "objects": [
+    "instance=10.0.0.12:10249",
+    "instance=10.0.0.12:10250",
+    "instance=10.0.0.12:9100",
+    "job_name=nightly-report-29950680",
+    "node=node-b",
+    "pod=nightly-report-29950680-mqf75"
+   ],
+   "note": "nightly report job: CPU, IO and temp files"
+  },
+  {
+   "kind": "nightly_batch",
+   "cls": "noise",
+   "start": 1797127230,
+   "end": 1797128790,
+   "objects": [
+    "instance=10.0.0.12:10249",
+    "instance=10.0.0.12:10250",
+    "instance=10.0.0.12:9100",
+    "job_name=nightly-report-29952120",
+    "node=node-b",
+    "pod=nightly-report-29952120-2gvpk"
+   ],
+   "note": "nightly report job: CPU, IO and temp files"
+  },
+  {
+   "kind": "job_failed",
+   "cls": "ticket",
+   "start": 1796695260,
+   "end": 1796725800,
+   "objects": [
+    "cronjob=nightly-report",
+    "job_name=nightly-report-29944921",
+    "pod=nightly-report-29944921-8x477",
+    "pod=nightly-report-29944921-h9cpf",
+    "pod=nightly-report-29944921-x9779"
+   ],
+   "note": "nightly report failed 3 times; failed job kept until someone deletes it"
+  },
+  {
+   "kind": "db_backup",
+   "cls": "noise",
+   "start": 1796432430,
+   "end": 1796433930,
+   "objects": [
+    "persistentvolumeclaim=data-payments-db-0"
+   ],
+   "note": "nightly dump written to the database volume, then removed"
+  },
+  {
+   "kind": "db_backup",
+   "cls": "noise",
+   "start": 1796518830,
+   "end": 1796520330,
+   "objects": [
+    "persistentvolumeclaim=data-payments-db-0"
+   ],
+   "note": "nightly dump written to the database volume, then removed"
+  },
+  {
+   "kind": "db_backup",
+   "cls": "noise",
+   "start": 1796605260,
+   "end": 1796606760,
+   "objects": [
+    "persistentvolumeclaim=data-payments-db-0"
+   ],
+   "note": "nightly dump written to the database volume, then removed"
+  },
+  {
+   "kind": "db_backup",
+   "cls": "noise",
+   "start": 1796691600,
+   "end": 1796693100,
+   "objects": [
+    "persistentvolumeclaim=data-payments-db-0"
+   ],
+   "note": "nightly dump written to the database volume, then removed"
+  },
+  {
+   "kind": "db_backup",
+   "cls": "noise",
+   "start": 1796778000,
+   "end": 1796779500,
+   "objects": [
+    "persistentvolumeclaim=data-payments-db-0"
+   ],
+   "note": "nightly dump written to the database volume, then removed"
+  },
+  {
+   "kind": "db_backup",
+   "cls": "noise",
+   "start": 1796864460,
+   "end": 1796865960,
+   "objects": [
+    "persistentvolumeclaim=data-payments-db-0"
+   ],
+   "note": "nightly dump written to the database volume, then removed"
+  },
+  {
+   "kind": "db_backup",
+   "cls": "noise",
+   "start": 1796950890,
+   "end": 1796952390,
+   "objects": [
+    "persistentvolumeclaim=data-payments-db-0"
+   ],
+   "note": "nightly dump written to the database volume, then removed"
+  },
+  {
+   "kind": "db_backup",
+   "cls": "noise",
+   "start": 1797037260,
+   "end": 1797038760,
+   "objects": [
+    "persistentvolumeclaim=data-payments-db-0"
+   ],
+   "note": "nightly dump written to the database volume, then removed"
+  },
+  {
+   "kind": "db_backup",
+   "cls": "noise",
+   "start": 1797123720,
+   "end": 1797125220,
+   "objects": [
+    "persistentvolumeclaim=data-payments-db-0"
+   ],
+   "note": "nightly dump written to the database volume, then removed"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796653980,
+   "end": 1796654580,
+   "objects": [
+    "deployment=cart",
+    "pod=cart-jxjfmmsn9j-dpdmc",
+    "pod=cart-jxjfmmsn9j-tpbpt",
+    "replicaset=cart-jxjfmmsn9j"
+   ],
+   "note": "routine rollout of cart"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796728590,
+   "end": 1796729190,
+   "objects": [
+    "deployment=frontend",
+    "pod=frontend-v6hcjml944-qjzzq",
+    "pod=frontend-v6hcjml944-xwcct",
+    "replicaset=frontend-v6hcjml944"
+   ],
+   "note": "routine rollout of frontend"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796728800,
+   "end": 1796729400,
+   "objects": [
+    "deployment=checkout",
+    "pod=checkout-q6wnwp658b-gm5pq",
+    "pod=checkout-q6wnwp658b-jp9g4",
+    "pod=checkout-q6wnwp658b-ngldl",
+    "replicaset=checkout-q6wnwp658b"
+   ],
+   "note": "routine rollout of checkout"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796741700,
+   "end": 1796742300,
+   "objects": [
+    "deployment=catalog",
+    "pod=catalog-d8xj5dskkb-mqlcw",
+    "pod=catalog-d8xj5dskkb-pk4mw",
+    "replicaset=catalog-d8xj5dskkb"
+   ],
+   "note": "routine rollout of catalog"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796815050,
+   "end": 1796815650,
+   "objects": [
+    "deployment=cart",
+    "pod=cart-h62wslw7gb-k9khl",
+    "pod=cart-h62wslw7gb-w27t7",
+    "replicaset=cart-h62wslw7gb"
+   ],
+   "note": "routine rollout of cart"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796817270,
+   "end": 1796817870,
+   "objects": [
+    "deployment=payments-api",
+    "pod=payments-api-5xz6bpqmn6-h2cpl",
+    "pod=payments-api-5xz6bpqmn6-jfpm2",
+    "replicaset=payments-api-5xz6bpqmn6"
+   ],
+   "note": "routine rollout of payments-api"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796821260,
+   "end": 1796821860,
+   "objects": [
+    "deployment=frontend",
+    "pod=frontend-hqkjdzhdwq-lvttj",
+    "pod=frontend-hqkjdzhdwq-pbpkl",
+    "replicaset=frontend-hqkjdzhdwq"
+   ],
+   "note": "routine rollout of frontend"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796822670,
+   "end": 1796823270,
+   "objects": [
+    "deployment=payments-api",
+    "pod=payments-api-wxwcngg77j-775f7",
+    "pod=payments-api-wxwcngg77j-l26rn",
+    "replicaset=payments-api-wxwcngg77j"
+   ],
+   "note": "routine rollout of payments-api"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796896440,
+   "end": 1796897040,
+   "objects": [
+    "deployment=payments-api",
+    "pod=payments-api-c884lzxdfj-d8dq4",
+    "pod=payments-api-c884lzxdfj-j9ckh",
+    "replicaset=payments-api-c884lzxdfj"
+   ],
+   "note": "routine rollout of payments-api"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796903400,
+   "end": 1796904000,
+   "objects": [
+    "deployment=frontend",
+    "pod=frontend-4q2tqcj75l-mttbw",
+    "pod=frontend-4q2tqcj75l-sffcq",
+    "replicaset=frontend-4q2tqcj75l"
+   ],
+   "note": "routine rollout of frontend"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796915400,
+   "end": 1796916000,
+   "objects": [
+    "deployment=catalog",
+    "pod=catalog-hrvddmg9vg-gbkr5",
+    "pod=catalog-hrvddmg9vg-gdl4q",
+    "replicaset=catalog-hrvddmg9vg"
+   ],
+   "note": "routine rollout of catalog"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796917200,
+   "end": 1796917800,
+   "objects": [
+    "deployment=payments-api",
+    "pod=payments-api-pml2f6s8l2-2nvfg",
+    "pod=payments-api-pml2f6s8l2-qnjbq",
+    "replicaset=payments-api-pml2f6s8l2"
+   ],
+   "note": "routine rollout of payments-api"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796919030,
+   "end": 1796919630,
+   "objects": [
+    "deployment=checkout",
+    "pod=checkout-6wbvv6l52g-4tlkm",
+    "pod=checkout-6wbvv6l52g-jr9gg",
+    "pod=checkout-6wbvv6l52g-qtcsx",
+    "pod=checkout-6wbvv6l52g-tfhws",
+    "replicaset=checkout-6wbvv6l52g"
+   ],
+   "note": "routine rollout of checkout"
+  },
+  {
+   "kind": "deploy",
+   "cls": "noise",
+   "start": 1796982030,
+   "end": 1796982930,
+   "objects": [
+    "deployment=catalog",
+    "pod=catalog-52jgcmmmtv-ht96w",
+    "pod=catalog-52jgcmmmtv-swrdh",
+    "replicaset=catalog-52jgcmmmtv"
+   ],
+   "note": "routine rollout of catalog with a slow image pull"
+  },
+  {
+   "kind": "oom_kill",
+   "cls": "ticket",
+   "start": 1797110190,
+   "end": 1797110490,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "node=node-b",
+    "pod=payments-api-pml2f6s8l2-qnjbq"
+   ],
+   "note": "payments-api container OOM-killed once"
+  },
+  {
+   "kind": "ksm_restart",
+   "cls": "noise",
+   "start": 1796915100,
+   "end": 1796915280,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "instance=10.244.1.45:8080",
+    "job=kube-state-metrics",
+    "node=node-b",
+    "pod=kps-kube-state-metrics-wdzvvqzvdc-k66jm"
+   ],
+   "note": "kube-state-metrics OOM-killed; two failed scrapes"
+  },
+  {
+   "kind": "cpu_steal",
+   "cls": "noise",
+   "start": 1796802060,
+   "end": 1796802720,
+   "objects": [
+    "instance=10.0.0.11:10249",
+    "instance=10.0.0.11:10250",
+    "instance=10.0.0.11:9100",
+    "node=node-a"
+   ],
+   "note": "noisy neighbour steals CPU"
+  },
+  {
+   "kind": "hpa_at_max",
+   "cls": "ticket",
+   "start": 1796489760,
+   "end": 1796509320,
+   "objects": [
+    "deployment=checkout",
+    "horizontalpodautoscaler=checkout"
+   ],
+   "note": "checkout HPA at its maximum of 6 replicas during the evening peak"
+  },
+  {
+   "kind": "hpa_at_max",
+   "cls": "ticket",
+   "start": 1796581020,
+   "end": 1796592930,
+   "objects": [
+    "deployment=checkout",
+    "horizontalpodautoscaler=checkout"
+   ],
+   "note": "checkout HPA at its maximum of 6 replicas during the evening peak"
+  },
+  {
+   "kind": "hpa_at_max",
+   "cls": "ticket",
+   "start": 1796665710,
+   "end": 1796679540,
+   "objects": [
+    "deployment=checkout",
+    "horizontalpodautoscaler=checkout"
+   ],
+   "note": "checkout HPA at its maximum of 6 replicas during the evening peak"
+  },
+  {
+   "kind": "hpa_at_max",
+   "cls": "ticket",
+   "start": 1796843760,
+   "end": 1796847480,
+   "objects": [
+    "deployment=checkout",
+    "horizontalpodautoscaler=checkout"
+   ],
+   "note": "checkout HPA at its maximum of 6 replicas during the evening peak"
+  },
+  {
+   "kind": "hpa_at_max",
+   "cls": "ticket",
+   "start": 1796935560,
+   "end": 1796936100,
+   "objects": [
+    "deployment=checkout",
+    "horizontalpodautoscaler=checkout"
+   ],
+   "note": "checkout HPA at its maximum of 6 replicas during the evening peak"
+  },
+  {
+   "kind": "hpa_at_max",
+   "cls": "ticket",
+   "start": 1797007890,
+   "end": 1797026160,
+   "objects": [
+    "deployment=checkout",
+    "horizontalpodautoscaler=checkout"
+   ],
+   "note": "checkout HPA at its maximum of 6 replicas during the evening peak"
+  },
+  {
+   "kind": "hpa_at_max",
+   "cls": "ticket",
+   "start": 1797100020,
+   "end": 1797105900,
+   "objects": [
+    "deployment=checkout",
+    "horizontalpodautoscaler=checkout"
+   ],
+   "note": "checkout HPA at its maximum of 6 replicas during the evening peak"
+  },
+  {
+   "kind": "hpa_at_max",
+   "cls": "ticket",
+   "start": 1797182490,
+   "end": 1797197940,
+   "objects": [
+    "deployment=checkout",
+    "horizontalpodautoscaler=checkout"
+   ],
+   "note": "checkout HPA at its maximum of 6 replicas during the evening peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796468820,
+   "end": 1796469420,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-wwwjp"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796473860,
+   "end": 1796480880,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-wwwjp"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796482110,
+   "end": 1796513310,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-wwwjp"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796571990,
+   "end": 1796600760,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-wwwjp"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796635350,
+   "end": 1796636970,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-wwwjp"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796640450,
+   "end": 1796642820,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-wwwjp"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796644590,
+   "end": 1796647950,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-wwwjp"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796650740,
+   "end": 1796653770,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-wwwjp"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796468970,
+   "end": 1796469630,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-7q2vc"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796473770,
+   "end": 1796479830,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-7q2vc"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796482050,
+   "end": 1796514390,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-7q2vc"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796566200,
+   "end": 1796566710,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-7q2vc"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796571900,
+   "end": 1796600850,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-7q2vc"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796635290,
+   "end": 1796637030,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-7q2vc"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796640090,
+   "end": 1796643210,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-7q2vc"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796644560,
+   "end": 1796647950,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-7q2vc"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796652030,
+   "end": 1796653800,
+   "objects": [
+    "pod=cart-6lbwc9l2zq-7q2vc"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796655090,
+   "end": 1796655660,
+   "objects": [
+    "pod=cart-jxjfmmsn9j-dpdmc"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796656950,
+   "end": 1796685390,
+   "objects": [
+    "pod=cart-jxjfmmsn9j-dpdmc"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796743080,
+   "end": 1796770230,
+   "objects": [
+    "pod=cart-jxjfmmsn9j-dpdmc"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796654400,
+   "end": 1796655510,
+   "objects": [
+    "pod=cart-jxjfmmsn9j-tpbpt"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796657310,
+   "end": 1796685330,
+   "objects": [
+    "pod=cart-jxjfmmsn9j-tpbpt"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796686890,
+   "end": 1796687580,
+   "objects": [
+    "pod=cart-jxjfmmsn9j-tpbpt"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796742930,
+   "end": 1796770050,
+   "objects": [
+    "pod=cart-jxjfmmsn9j-tpbpt"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796817720,
+   "end": 1796819070,
+   "objects": [
+    "pod=cart-h62wslw7gb-w27t7"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796828850,
+   "end": 1796859690,
+   "objects": [
+    "pod=cart-h62wslw7gb-w27t7"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796913240,
+   "end": 1796942850,
+   "objects": [
+    "pod=cart-h62wslw7gb-w27t7"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796998620,
+   "end": 1797032010,
+   "objects": [
+    "pod=cart-h62wslw7gb-w27t7"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1797092310,
+   "end": 1797115350,
+   "objects": [
+    "pod=cart-h62wslw7gb-w27t7"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1797161040,
+   "end": 1797165750,
+   "objects": [
+    "pod=cart-h62wslw7gb-w27t7"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1797173490,
+   "end": 1797175080,
+   "objects": [
+    "pod=cart-h62wslw7gb-w27t7"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1797176700,
+   "end": 1797203160,
+   "objects": [
+    "pod=cart-h62wslw7gb-w27t7"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1797206010,
+   "end": 1797206400,
+   "objects": [
+    "pod=cart-h62wslw7gb-w27t7"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796816340,
+   "end": 1796819070,
+   "objects": [
+    "pod=cart-h62wslw7gb-k9khl"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796828850,
+   "end": 1796859540,
+   "objects": [
+    "pod=cart-h62wslw7gb-k9khl"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796913900,
+   "end": 1796941950,
+   "objects": [
+    "pod=cart-h62wslw7gb-k9khl"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796985210,
+   "end": 1796985600,
+   "objects": [
+    "pod=cart-h62wslw7gb-k9khl"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1796997870,
+   "end": 1797031860,
+   "objects": [
+    "pod=cart-h62wslw7gb-k9khl"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1797092430,
+   "end": 1797114780,
+   "objects": [
+    "pod=cart-h62wslw7gb-k9khl"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1797163560,
+   "end": 1797165870,
+   "objects": [
+    "pod=cart-h62wslw7gb-k9khl"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1797171750,
+   "end": 1797172110,
+   "objects": [
+    "pod=cart-h62wslw7gb-k9khl"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1797173610,
+   "end": 1797174510,
+   "objects": [
+    "pod=cart-h62wslw7gb-k9khl"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1797176730,
+   "end": 1797203100,
+   "objects": [
+    "pod=cart-h62wslw7gb-k9khl"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "cpu_throttling",
+   "cls": "ticket",
+   "start": 1797206010,
+   "end": 1797206400,
+   "objects": [
+    "pod=cart-h62wslw7gb-k9khl"
+   ],
+   "note": "cart runs into its CPU limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796843040,
+   "end": 1796850360,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "node=node-a"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796851800,
+   "end": 1796853030,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "node=node-a"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796903400,
+   "end": 1796905410,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "node=node-a"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796909430,
+   "end": 1796944080,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "node=node-a"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796945550,
+   "end": 1796947200,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "node=node-a"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796980830,
+   "end": 1797033600,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "node=node-a"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1797071160,
+   "end": 1797078930,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "node=node-a"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1797083550,
+   "end": 1797085590,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "node=node-a"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1797088890,
+   "end": 1797120000,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "node=node-a"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1797154800,
+   "end": 1797206400,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "node=node-a"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796488830,
+   "end": 1796509650,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "node=node-b"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796579550,
+   "end": 1796593980,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "node=node-b"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796661300,
+   "end": 1796680770,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "node=node-b"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796729970,
+   "end": 1796733060,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "node=node-b"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796737530,
+   "end": 1796737560,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "node=node-b"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796739600,
+   "end": 1796772990,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "node=node-b"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796488530,
+   "end": 1796509650,
+   "objects": [
+    "instance=10.0.0.13:9100",
+    "node=node-c"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796579550,
+   "end": 1796593980,
+   "objects": [
+    "instance=10.0.0.13:9100",
+    "node=node-c"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796661150,
+   "end": 1796680770,
+   "objects": [
+    "instance=10.0.0.13:9100",
+    "node=node-c"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796821320,
+   "end": 1796821350,
+   "objects": [
+    "instance=10.0.0.13:9100",
+    "node=node-c"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796843040,
+   "end": 1796850360,
+   "objects": [
+    "instance=10.0.0.13:9100",
+    "node=node-c"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "conntrack_high",
+   "cls": "ticket",
+   "start": 1796851830,
+   "end": 1796852220,
+   "objects": [
+    "instance=10.0.0.13:9100",
+    "node=node-c"
+   ],
+   "note": "conntrack table above 65% of its limit at peak"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796436360,
+   "end": 1796436390,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "job=node-exporter",
+    "node=node-a",
+    "pod=kps-prometheus-node-exporter-n9b49"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796744820,
+   "end": 1796744850,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "job=node-exporter",
+    "node=node-a",
+    "pod=kps-prometheus-node-exporter-n9b49"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796782260,
+   "end": 1796782290,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "job=node-exporter",
+    "node=node-a",
+    "pod=kps-prometheus-node-exporter-n9b49"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796868360,
+   "end": 1796868390,
+   "objects": [
+    "instance=10.0.0.11:9100",
+    "job=node-exporter",
+    "node=node-a",
+    "pod=kps-prometheus-node-exporter-n9b49"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796562690,
+   "end": 1796562720,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796642490,
+   "end": 1796642520,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796800590,
+   "end": 1796800620,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796436330,
+   "end": 1796436360,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796608890,
+   "end": 1796608920,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796609490,
+   "end": 1796609520,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796610060,
+   "end": 1796610090,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796610540,
+   "end": 1796610570,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796636130,
+   "end": 1796636160,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796672310,
+   "end": 1796672340,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796491410,
+   "end": 1796491440,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796542770,
+   "end": 1796542800,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796613180,
+   "end": 1796613210,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796844270,
+   "end": 1796844300,
+   "objects": [
+    "instance=10.0.0.11:10250",
+    "job=kubelet",
+    "node=node-a"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796569470,
+   "end": 1796569500,
+   "objects": [
+    "instance=10.0.0.11:10249",
+    "job=kube-proxy",
+    "node=node-a",
+    "pod=kube-proxy-pbjgf"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797020580,
+   "end": 1797020610,
+   "objects": [
+    "instance=10.0.0.11:10249",
+    "job=kube-proxy",
+    "node=node-a",
+    "pod=kube-proxy-pbjgf"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797203670,
+   "end": 1797203700,
+   "objects": [
+    "instance=10.0.0.11:10249",
+    "job=kube-proxy",
+    "node=node-a",
+    "pod=kube-proxy-pbjgf"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796695830,
+   "end": 1796695860,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "job=node-exporter",
+    "node=node-b",
+    "pod=kps-prometheus-node-exporter-2wbr2"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796752500,
+   "end": 1796752530,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "job=node-exporter",
+    "node=node-b",
+    "pod=kps-prometheus-node-exporter-2wbr2"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797042150,
+   "end": 1797042180,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "job=node-exporter",
+    "node=node-b",
+    "pod=kps-prometheus-node-exporter-2wbr2"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797085650,
+   "end": 1797085680,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "job=node-exporter",
+    "node=node-b",
+    "pod=kps-prometheus-node-exporter-2wbr2"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797127500,
+   "end": 1797127530,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "job=node-exporter",
+    "node=node-b",
+    "pod=kps-prometheus-node-exporter-2wbr2"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797128310,
+   "end": 1797128340,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "job=node-exporter",
+    "node=node-b",
+    "pod=kps-prometheus-node-exporter-2wbr2"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797139140,
+   "end": 1797139170,
+   "objects": [
+    "instance=10.0.0.12:9100",
+    "job=node-exporter",
+    "node=node-b",
+    "pod=kps-prometheus-node-exporter-2wbr2"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796712270,
+   "end": 1796712300,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796742420,
+   "end": 1796742450,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796851680,
+   "end": 1796851710,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797169170,
+   "end": 1797169200,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796627850,
+   "end": 1796627880,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796719350,
+   "end": 1796719380,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797040920,
+   "end": 1797040950,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797041070,
+   "end": 1797041100,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797041220,
+   "end": 1797041250,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797041490,
+   "end": 1797041520,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797041640,
+   "end": 1797041670,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797128040,
+   "end": 1797128070,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796504970,
+   "end": 1796505000,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796513940,
+   "end": 1796513970,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796829870,
+   "end": 1796829900,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796947320,
+   "end": 1796947350,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796958930,
+   "end": 1796958960,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797110340,
+   "end": 1797110370,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797178590,
+   "end": 1797178620,
+   "objects": [
+    "instance=10.0.0.12:10250",
+    "job=kubelet",
+    "node=node-b"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796538900,
+   "end": 1796538930,
+   "objects": [
+    "instance=10.0.0.12:10249",
+    "job=kube-proxy",
+    "node=node-b",
+    "pod=kube-proxy-hwct7"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796740800,
+   "end": 1796740830,
+   "objects": [
+    "instance=10.0.0.12:10249",
+    "job=kube-proxy",
+    "node=node-b",
+    "pod=kube-proxy-hwct7"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797032130,
+   "end": 1797032160,
+   "objects": [
+    "instance=10.0.0.12:10249",
+    "job=kube-proxy",
+    "node=node-b",
+    "pod=kube-proxy-hwct7"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797110130,
+   "end": 1797110160,
+   "objects": [
+    "instance=10.0.0.12:10249",
+    "job=kube-proxy",
+    "node=node-b",
+    "pod=kube-proxy-hwct7"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796500380,
+   "end": 1796500410,
+   "objects": [
+    "instance=10.0.0.13:9100",
+    "job=node-exporter",
+    "node=node-c",
+    "pod=kps-prometheus-node-exporter-nk78s"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796570820,
+   "end": 1796570850,
+   "objects": [
+    "instance=10.0.0.13:9100",
+    "job=node-exporter",
+    "node=node-c",
+    "pod=kps-prometheus-node-exporter-nk78s"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796621130,
+   "end": 1796621160,
+   "objects": [
+    "instance=10.0.0.13:9100",
+    "job=node-exporter",
+    "node=node-c",
+    "pod=kps-prometheus-node-exporter-nk78s"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796703480,
+   "end": 1796703510,
+   "objects": [
+    "instance=10.0.0.13:10250",
+    "job=kubelet",
+    "node=node-c"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796889810,
+   "end": 1796889840,
+   "objects": [
+    "instance=10.0.0.13:10250",
+    "job=kubelet",
+    "node=node-c"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796913450,
+   "end": 1796913480,
+   "objects": [
+    "instance=10.0.0.13:10250",
+    "job=kubelet",
+    "node=node-c"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796522580,
+   "end": 1796522610,
+   "objects": [
+    "instance=10.0.0.13:10250",
+    "job=kubelet",
+    "node=node-c"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796523810,
+   "end": 1796523840,
+   "objects": [
+    "instance=10.0.0.13:10250",
+    "job=kubelet",
+    "node=node-c"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796724750,
+   "end": 1796724780,
+   "objects": [
+    "instance=10.0.0.13:10250",
+    "job=kubelet",
+    "node=node-c"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797090270,
+   "end": 1797090300,
+   "objects": [
+    "instance=10.0.0.13:10250",
+    "job=kubelet",
+    "node=node-c"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796454000,
+   "end": 1796454030,
+   "objects": [
+    "instance=10.0.0.13:10250",
+    "job=kubelet",
+    "node=node-c"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797199080,
+   "end": 1797199110,
+   "objects": [
+    "instance=10.0.0.13:10250",
+    "job=kubelet",
+    "node=node-c"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796557410,
+   "end": 1796557440,
+   "objects": [
+    "instance=10.0.0.13:10249",
+    "job=kube-proxy",
+    "node=node-c",
+    "pod=kube-proxy-x7427"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796657070,
+   "end": 1796657100,
+   "objects": [
+    "instance=10.0.0.13:10249",
+    "job=kube-proxy",
+    "node=node-c",
+    "pod=kube-proxy-x7427"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796865660,
+   "end": 1796865690,
+   "objects": [
+    "instance=10.0.0.13:10249",
+    "job=kube-proxy",
+    "node=node-c",
+    "pod=kube-proxy-x7427"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796824890,
+   "end": 1796824920,
+   "objects": [
+    "instance=10.0.0.14:9100",
+    "job=node-exporter",
+    "node=node-mon",
+    "pod=kps-prometheus-node-exporter-gpzqg"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797043350,
+   "end": 1797043380,
+   "objects": [
+    "instance=10.0.0.14:9100",
+    "job=node-exporter",
+    "node=node-mon",
+    "pod=kps-prometheus-node-exporter-gpzqg"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797069240,
+   "end": 1797069270,
+   "objects": [
+    "instance=10.0.0.14:9100",
+    "job=node-exporter",
+    "node=node-mon",
+    "pod=kps-prometheus-node-exporter-gpzqg"
+   ],
+   "note": "1 failed scrape(s) of node-exporter"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796628810,
+   "end": 1796628840,
+   "objects": [
+    "instance=10.0.0.14:10250",
+    "job=kubelet",
+    "node=node-mon"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796782410,
+   "end": 1796782440,
+   "objects": [
+    "instance=10.0.0.14:10250",
+    "job=kubelet",
+    "node=node-mon"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796876130,
+   "end": 1796876160,
+   "objects": [
+    "instance=10.0.0.14:10250",
+    "job=kubelet",
+    "node=node-mon"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797128490,
+   "end": 1797128520,
+   "objects": [
+    "instance=10.0.0.14:10250",
+    "job=kubelet",
+    "node=node-mon"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796478180,
+   "end": 1796478210,
+   "objects": [
+    "instance=10.0.0.14:10250",
+    "job=kubelet",
+    "node=node-mon"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796495880,
+   "end": 1796495910,
+   "objects": [
+    "instance=10.0.0.14:10250",
+    "job=kubelet",
+    "node=node-mon"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796820600,
+   "end": 1796820630,
+   "objects": [
+    "instance=10.0.0.14:10250",
+    "job=kubelet",
+    "node=node-mon"
+   ],
+   "note": "1 failed scrape(s) of kubelet"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796464380,
+   "end": 1796464410,
+   "objects": [
+    "instance=10.0.0.14:10249",
+    "job=kube-proxy",
+    "node=node-mon",
+    "pod=kube-proxy-7f2m6"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796621160,
+   "end": 1796621190,
+   "objects": [
+    "instance=10.0.0.14:10249",
+    "job=kube-proxy",
+    "node=node-mon",
+    "pod=kube-proxy-7f2m6"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796803500,
+   "end": 1796803530,
+   "objects": [
+    "instance=10.0.0.14:10249",
+    "job=kube-proxy",
+    "node=node-mon",
+    "pod=kube-proxy-7f2m6"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796874900,
+   "end": 1796874930,
+   "objects": [
+    "instance=10.0.0.14:10249",
+    "job=kube-proxy",
+    "node=node-mon",
+    "pod=kube-proxy-7f2m6"
+   ],
+   "note": "1 failed scrape(s) of kube-proxy"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796462400,
+   "end": 1796462430,
+   "objects": [
+    "instance=10.0.0.2:443",
+    "job=apiserver"
+   ],
+   "note": "1 failed scrape(s) of apiserver"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796533830,
+   "end": 1796533860,
+   "objects": [
+    "instance=10.0.0.2:443",
+    "job=apiserver"
+   ],
+   "note": "1 failed scrape(s) of apiserver"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797058650,
+   "end": 1797058680,
+   "objects": [
+    "instance=10.0.0.2:443",
+    "job=apiserver"
+   ],
+   "note": "1 failed scrape(s) of apiserver"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796840370,
+   "end": 1796840400,
+   "objects": [
+    "instance=10.0.0.2:10259",
+    "job=kube-scheduler"
+   ],
+   "note": "1 failed scrape(s) of kube-scheduler"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796976510,
+   "end": 1796976540,
+   "objects": [
+    "instance=10.0.0.2:10259",
+    "job=kube-scheduler"
+   ],
+   "note": "1 failed scrape(s) of kube-scheduler"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797197820,
+   "end": 1797197850,
+   "objects": [
+    "instance=10.0.0.2:10259",
+    "job=kube-scheduler"
+   ],
+   "note": "1 failed scrape(s) of kube-scheduler"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796444760,
+   "end": 1796444790,
+   "objects": [
+    "instance=10.0.0.2:10257",
+    "job=kube-controller-manager"
+   ],
+   "note": "1 failed scrape(s) of kube-controller-manager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796509620,
+   "end": 1796509650,
+   "objects": [
+    "instance=10.0.0.2:10257",
+    "job=kube-controller-manager"
+   ],
+   "note": "1 failed scrape(s) of kube-controller-manager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796556060,
+   "end": 1796556090,
+   "objects": [
+    "instance=10.0.0.2:10257",
+    "job=kube-controller-manager"
+   ],
+   "note": "1 failed scrape(s) of kube-controller-manager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796899770,
+   "end": 1796899800,
+   "objects": [
+    "instance=10.0.0.2:10257",
+    "job=kube-controller-manager"
+   ],
+   "note": "1 failed scrape(s) of kube-controller-manager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796951100,
+   "end": 1796951130,
+   "objects": [
+    "instance=10.0.0.2:10257",
+    "job=kube-controller-manager"
+   ],
+   "note": "1 failed scrape(s) of kube-controller-manager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797118170,
+   "end": 1797118200,
+   "objects": [
+    "instance=10.0.0.2:10257",
+    "job=kube-controller-manager"
+   ],
+   "note": "1 failed scrape(s) of kube-controller-manager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796746140,
+   "end": 1796746170,
+   "objects": [
+    "instance=10.0.0.2:2381",
+    "job=kube-etcd"
+   ],
+   "note": "1 failed scrape(s) of kube-etcd"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796991090,
+   "end": 1796991120,
+   "objects": [
+    "instance=10.0.0.2:2381",
+    "job=kube-etcd"
+   ],
+   "note": "1 failed scrape(s) of kube-etcd"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796620410,
+   "end": 1796620440,
+   "objects": [
+    "instance=10.244.1.13:8080",
+    "job=frontend",
+    "pod=frontend-b8t8fgrsj4-9x7ts"
+   ],
+   "note": "1 failed scrape(s) of frontend"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796473710,
+   "end": 1796473740,
+   "objects": [
+    "instance=10.244.2.13:8080",
+    "job=frontend",
+    "pod=frontend-b8t8fgrsj4-jcfmk"
+   ],
+   "note": "1 failed scrape(s) of frontend"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796562840,
+   "end": 1796562870,
+   "objects": [
+    "instance=10.244.2.13:8080",
+    "job=frontend",
+    "pod=frontend-b8t8fgrsj4-jcfmk"
+   ],
+   "note": "1 failed scrape(s) of frontend"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796565810,
+   "end": 1796565840,
+   "objects": [
+    "instance=10.244.2.13:8080",
+    "job=frontend",
+    "pod=frontend-b8t8fgrsj4-jcfmk"
+   ],
+   "note": "1 failed scrape(s) of frontend"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796497860,
+   "end": 1796497890,
+   "objects": [
+    "instance=10.244.0.16:9153",
+    "job=coredns",
+    "pod=coredns-zsn7khdmhv-l76xc"
+   ],
+   "note": "1 failed scrape(s) of coredns"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796738850,
+   "end": 1796738880,
+   "objects": [
+    "instance=10.244.0.16:9153",
+    "job=coredns",
+    "pod=coredns-zsn7khdmhv-l76xc"
+   ],
+   "note": "1 failed scrape(s) of coredns"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796763180,
+   "end": 1796763210,
+   "objects": [
+    "instance=10.244.0.16:9153",
+    "job=coredns",
+    "pod=coredns-zsn7khdmhv-l76xc"
+   ],
+   "note": "1 failed scrape(s) of coredns"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796606760,
+   "end": 1796606790,
+   "objects": [
+    "instance=10.244.0.17:9153",
+    "job=coredns",
+    "pod=coredns-zsn7khdmhv-25nkv"
+   ],
+   "note": "1 failed scrape(s) of coredns"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796710440,
+   "end": 1796710470,
+   "objects": [
+    "instance=10.244.0.17:9153",
+    "job=coredns",
+    "pod=coredns-zsn7khdmhv-25nkv"
+   ],
+   "note": "1 failed scrape(s) of coredns"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796741280,
+   "end": 1796741310,
+   "objects": [
+    "instance=10.244.0.17:9153",
+    "job=coredns",
+    "pod=coredns-zsn7khdmhv-25nkv"
+   ],
+   "note": "1 failed scrape(s) of coredns"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796644110,
+   "end": 1796644140,
+   "objects": [
+    "instance=10.244.1.17:8080",
+    "job=kube-state-metrics",
+    "pod=kps-kube-state-metrics-wdzvvqzvdc-bxpbk"
+   ],
+   "note": "1 failed scrape(s) of kube-state-metrics"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796529810,
+   "end": 1796529840,
+   "objects": [
+    "instance=10.244.3.13:10250",
+    "job=kps-kube-prometheus-stack-operator",
+    "pod=kps-kube-prometheus-stack-operator-sftsbjv8lg-4vcpn"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-operator"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796776140,
+   "end": 1796776170,
+   "objects": [
+    "instance=10.244.3.13:10250",
+    "job=kps-kube-prometheus-stack-operator",
+    "pod=kps-kube-prometheus-stack-operator-sftsbjv8lg-4vcpn"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-operator"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796797740,
+   "end": 1796797770,
+   "objects": [
+    "instance=10.244.3.13:10250",
+    "job=kps-kube-prometheus-stack-operator",
+    "pod=kps-kube-prometheus-stack-operator-sftsbjv8lg-4vcpn"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-operator"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797173340,
+   "end": 1797173370,
+   "objects": [
+    "instance=10.244.3.13:10250",
+    "job=kps-kube-prometheus-stack-operator",
+    "pod=kps-kube-prometheus-stack-operator-sftsbjv8lg-4vcpn"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-operator"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796950980,
+   "end": 1796951010,
+   "objects": [
+    "instance=10.244.3.14:3000",
+    "job=kps-grafana",
+    "pod=kps-grafana-t46ptx74js-jdklg"
+   ],
+   "note": "1 failed scrape(s) of kps-grafana"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796954880,
+   "end": 1796954910,
+   "objects": [
+    "instance=10.244.3.14:3000",
+    "job=kps-grafana",
+    "pod=kps-grafana-t46ptx74js-jdklg"
+   ],
+   "note": "1 failed scrape(s) of kps-grafana"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796585580,
+   "end": 1796585610,
+   "objects": [
+    "instance=10.244.3.15:9090",
+    "job=kps-kube-prometheus-stack-prometheus",
+    "pod=prometheus-kps-kube-prometheus-stack-prometheus-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-prometheus"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796602050,
+   "end": 1796602080,
+   "objects": [
+    "instance=10.244.3.15:9090",
+    "job=kps-kube-prometheus-stack-prometheus",
+    "pod=prometheus-kps-kube-prometheus-stack-prometheus-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-prometheus"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796724900,
+   "end": 1796724930,
+   "objects": [
+    "instance=10.244.3.15:9090",
+    "job=kps-kube-prometheus-stack-prometheus",
+    "pod=prometheus-kps-kube-prometheus-stack-prometheus-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-prometheus"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796773380,
+   "end": 1796773410,
+   "objects": [
+    "instance=10.244.3.15:9090",
+    "job=kps-kube-prometheus-stack-prometheus",
+    "pod=prometheus-kps-kube-prometheus-stack-prometheus-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-prometheus"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797101520,
+   "end": 1797101550,
+   "objects": [
+    "instance=10.244.3.15:9090",
+    "job=kps-kube-prometheus-stack-prometheus",
+    "pod=prometheus-kps-kube-prometheus-stack-prometheus-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-prometheus"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796546760,
+   "end": 1796546790,
+   "objects": [
+    "instance=10.244.3.15:8080",
+    "job=kps-kube-prometheus-stack-prometheus",
+    "pod=prometheus-kps-kube-prometheus-stack-prometheus-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-prometheus"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796652900,
+   "end": 1796652930,
+   "objects": [
+    "instance=10.244.3.15:8080",
+    "job=kps-kube-prometheus-stack-prometheus",
+    "pod=prometheus-kps-kube-prometheus-stack-prometheus-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-prometheus"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796668260,
+   "end": 1796668290,
+   "objects": [
+    "instance=10.244.3.15:8080",
+    "job=kps-kube-prometheus-stack-prometheus",
+    "pod=prometheus-kps-kube-prometheus-stack-prometheus-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-prometheus"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796888670,
+   "end": 1796888700,
+   "objects": [
+    "instance=10.244.3.15:8080",
+    "job=kps-kube-prometheus-stack-prometheus",
+    "pod=prometheus-kps-kube-prometheus-stack-prometheus-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-prometheus"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796903310,
+   "end": 1796903340,
+   "objects": [
+    "instance=10.244.3.15:8080",
+    "job=kps-kube-prometheus-stack-prometheus",
+    "pod=prometheus-kps-kube-prometheus-stack-prometheus-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-prometheus"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796967990,
+   "end": 1796968020,
+   "objects": [
+    "instance=10.244.3.15:8080",
+    "job=kps-kube-prometheus-stack-prometheus",
+    "pod=prometheus-kps-kube-prometheus-stack-prometheus-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-prometheus"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797052230,
+   "end": 1797052260,
+   "objects": [
+    "instance=10.244.3.15:8080",
+    "job=kps-kube-prometheus-stack-prometheus",
+    "pod=prometheus-kps-kube-prometheus-stack-prometheus-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-prometheus"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796945430,
+   "end": 1796945460,
+   "objects": [
+    "instance=10.244.3.16:9093",
+    "job=kps-kube-prometheus-stack-alertmanager",
+    "pod=alertmanager-kps-kube-prometheus-stack-alertmanager-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-alertmanager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797056640,
+   "end": 1797056670,
+   "objects": [
+    "instance=10.244.3.16:9093",
+    "job=kps-kube-prometheus-stack-alertmanager",
+    "pod=alertmanager-kps-kube-prometheus-stack-alertmanager-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-alertmanager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797096210,
+   "end": 1797096240,
+   "objects": [
+    "instance=10.244.3.16:9093",
+    "job=kps-kube-prometheus-stack-alertmanager",
+    "pod=alertmanager-kps-kube-prometheus-stack-alertmanager-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-alertmanager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796714700,
+   "end": 1796714730,
+   "objects": [
+    "instance=10.244.3.16:8080",
+    "job=kps-kube-prometheus-stack-alertmanager",
+    "pod=alertmanager-kps-kube-prometheus-stack-alertmanager-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-alertmanager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797121680,
+   "end": 1797121710,
+   "objects": [
+    "instance=10.244.3.16:8080",
+    "job=kps-kube-prometheus-stack-alertmanager",
+    "pod=alertmanager-kps-kube-prometheus-stack-alertmanager-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-alertmanager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797146580,
+   "end": 1797146610,
+   "objects": [
+    "instance=10.244.3.16:8080",
+    "job=kps-kube-prometheus-stack-alertmanager",
+    "pod=alertmanager-kps-kube-prometheus-stack-alertmanager-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-alertmanager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797188610,
+   "end": 1797188640,
+   "objects": [
+    "instance=10.244.3.16:8080",
+    "job=kps-kube-prometheus-stack-alertmanager",
+    "pod=alertmanager-kps-kube-prometheus-stack-alertmanager-0"
+   ],
+   "note": "1 failed scrape(s) of kps-kube-prometheus-stack-alertmanager"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796738700,
+   "end": 1796738730,
+   "objects": [
+    "instance=10.244.1.34:8080",
+    "job=frontend",
+    "pod=frontend-v6hcjml944-qjzzq"
+   ],
+   "note": "1 failed scrape(s) of frontend"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796842140,
+   "end": 1796842170,
+   "objects": [
+    "instance=10.244.1.45:8080",
+    "job=kube-state-metrics",
+    "pod=kps-kube-state-metrics-wdzvvqzvdc-k66jm"
+   ],
+   "note": "1 failed scrape(s) of kube-state-metrics"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796915970,
+   "end": 1796916000,
+   "objects": [
+    "instance=10.244.1.45:8080",
+    "job=kube-state-metrics",
+    "pod=kps-kube-state-metrics-wdzvvqzvdc-k66jm"
+   ],
+   "note": "1 failed scrape(s) of kube-state-metrics"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796986650,
+   "end": 1796986680,
+   "objects": [
+    "instance=10.244.1.45:8080",
+    "job=kube-state-metrics",
+    "pod=kps-kube-state-metrics-wdzvvqzvdc-k66jm"
+   ],
+   "note": "1 failed scrape(s) of kube-state-metrics"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797054810,
+   "end": 1797054840,
+   "objects": [
+    "instance=10.244.1.45:8080",
+    "job=kube-state-metrics",
+    "pod=kps-kube-state-metrics-wdzvvqzvdc-k66jm"
+   ],
+   "note": "1 failed scrape(s) of kube-state-metrics"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797069960,
+   "end": 1797069990,
+   "objects": [
+    "instance=10.244.1.45:8080",
+    "job=kube-state-metrics",
+    "pod=kps-kube-state-metrics-wdzvvqzvdc-k66jm"
+   ],
+   "note": "1 failed scrape(s) of kube-state-metrics"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796810580,
+   "end": 1796810610,
+   "objects": [
+    "instance=10.244.2.45:9153",
+    "job=coredns",
+    "pod=coredns-zsn7khdmhv-6kl78"
+   ],
+   "note": "1 failed scrape(s) of coredns"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796905410,
+   "end": 1796905440,
+   "objects": [
+    "instance=10.244.2.45:9153",
+    "job=coredns",
+    "pod=coredns-zsn7khdmhv-6kl78"
+   ],
+   "note": "1 failed scrape(s) of coredns"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796953800,
+   "end": 1796953830,
+   "objects": [
+    "instance=10.244.2.45:9153",
+    "job=coredns",
+    "pod=coredns-zsn7khdmhv-6kl78"
+   ],
+   "note": "1 failed scrape(s) of coredns"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797012870,
+   "end": 1797012900,
+   "objects": [
+    "instance=10.244.2.46:9153",
+    "job=coredns",
+    "pod=coredns-zsn7khdmhv-6g6c8"
+   ],
+   "note": "1 failed scrape(s) of coredns"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1796893140,
+   "end": 1796893170,
+   "objects": [
+    "instance=10.244.1.54:8080",
+    "job=frontend",
+    "pod=frontend-hqkjdzhdwq-vgl9z"
+   ],
+   "note": "1 failed scrape(s) of frontend"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797064710,
+   "end": 1797064740,
+   "objects": [
+    "instance=10.244.0.56:8080",
+    "job=frontend",
+    "pod=frontend-4q2tqcj75l-sffcq"
+   ],
+   "note": "1 failed scrape(s) of frontend"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797124980,
+   "end": 1797125010,
+   "objects": [
+    "instance=10.244.0.56:8080",
+    "job=frontend",
+    "pod=frontend-4q2tqcj75l-sffcq"
+   ],
+   "note": "1 failed scrape(s) of frontend"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797097080,
+   "end": 1797097110,
+   "objects": [
+    "instance=10.244.0.57:8080",
+    "job=frontend",
+    "pod=frontend-4q2tqcj75l-mttbw"
+   ],
+   "note": "1 failed scrape(s) of frontend"
+  },
+  {
+   "kind": "scrape_gap",
+   "cls": "noise",
+   "start": 1797194670,
+   "end": 1797194700,
+   "objects": [
+    "instance=10.244.0.57:8080",
+    "job=frontend",
+    "pod=frontend-4q2tqcj75l-mttbw"
+   ],
+   "note": "1 failed scrape(s) of frontend"
+  }
+ ],
+ "evictions": [
+  {
+   "step": 14935,
+   "kind": "image_gc",
+   "node": "node-c",
+   "ts": 1796876850
+  },
+  {
+   "step": 15370,
+   "kind": "evict",
+   "node": "node-c",
+   "pod": "catalog-d8xj5dskkb-xhk2f",
+   "ts": 1796889900
+  },
+  {
+   "step": 15374,
+   "kind": "evict",
+   "node": "node-c",
+   "pod": "frontend-hqkjdzhdwq-lvttj",
+   "ts": 1796890020
+  },
+  {
+   "step": 15378,
+   "kind": "evict",
+   "node": "node-c",
+   "pod": "payments-api-wxwcngg77j-l26rn",
+   "ts": 1796890140
+  }
+ ],
+ "series": 9280,
+ "samples": 43621477,
+ "pods": 206
+}

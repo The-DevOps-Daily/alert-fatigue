@@ -1,0 +1,411 @@
+{
+ "config": "awesome-slo",
+ "seed": 1,
+ "episodes": 111,
+ "alert_series": 49,
+ "rules_that_fired": 24,
+ "short_under_5m": 0,
+ "refires_within_30m": 19,
+ "median_episode_min": 32.5,
+ "by_class": {
+  "noise": 42,
+  "incident": 16,
+  "ticket": 53
+ },
+ "by_kind": {
+  "nightly_batch": 31,
+  "conntrack_high": 27,
+  "hpa_at_max": 19,
+  "disk_fill": 7,
+  "outage_a": 7,
+  "job_failed": 5,
+  "scrape_gap": 4,
+  "db_backup": 4,
+  "oom_kill": 2,
+  "ksm_restart": 2,
+  "outage_b": 2,
+  "cpu_steal": 1
+ },
+ "chat_messages": 63,
+ "chat_with_incident": 10,
+ "chat_by_kind": {
+  "conntrack_high": 22,
+  "nightly_batch": 17,
+  "disk_fill": 7,
+  "job_failed": 6,
+  "scrape_gap": 6,
+  "db_backup": 4,
+  "outage_a": 3,
+  "oom_kill": 2,
+  "ksm_restart": 2,
+  "hpa_at_max": 2,
+  "cpu_steal": 1
+ },
+ "pager_notifications": 8,
+ "pages": 3,
+ "pages_actionable": 3,
+ "pages_night": 1,
+ "pages_closed_within_15m": 0,
+ "page_kinds": {
+  "disk_fill": 1,
+  "outage_a": 1,
+  "outage_b": 1
+ },
+ "detection": {
+  "outage_a": {
+   "start": 1796911830,
+   "end": 1796914920,
+   "impact_start": 1796911860,
+   "alert_series": 7,
+   "alertnames": {
+    "KubernetesContainerOomKiller": 3,
+    "KubernetesPodCrashLooping": 3,
+    "CheckoutAvailabilityBudgetBurn": 1
+   },
+   "first_page_after_impact_min": 19.5,
+   "first_chat_after_impact_min": 15.0,
+   "first_page_min": 20.0,
+   "first_page_opened_incident": true,
+   "first_page_alerts": [
+    "CheckoutAvailabilityBudgetBurn"
+   ],
+   "first_chat_min": 15.5,
+   "pager_notifications": 1,
+   "chat_notifications": 3
+  },
+  "outage_b": {
+   "start": 1797107160,
+   "end": 1797110010,
+   "impact_start": 1797107190,
+   "alert_series": 2,
+   "alertnames": {
+    "CheckoutAvailabilityBudgetBurn": 1,
+    "CheckoutLatencyBudgetBurn": 1
+   },
+   "first_page_after_impact_min": 17.5,
+   "first_chat_after_impact_min": null,
+   "first_page_min": 18.0,
+   "first_page_opened_incident": true,
+   "first_page_alerts": [
+    "CheckoutAvailabilityBudgetBurn"
+   ],
+   "first_chat_min": null,
+   "pager_notifications": 3,
+   "chat_notifications": 0
+  },
+  "disk_fill": {
+   "start": 1796725770,
+   "end": 1796809560,
+   "impact_start": null,
+   "alert_series": 6,
+   "alertnames": {
+    "HostOutOfDiskSpace": 1,
+    "HostDiskMayFillIn24Hours": 2,
+    "KubernetesNodeDiskPressure": 1,
+    "KubernetesPodNotHealthy": 3
+   },
+   "first_page_after_impact_min": 1089.0,
+   "first_chat_after_impact_min": 121.5,
+   "first_page_min": 1089.0,
+   "first_page_opened_incident": true,
+   "first_page_alerts": [
+    "HostOutOfDiskSpace"
+   ],
+   "first_chat_min": 121.5,
+   "pager_notifications": 1,
+   "chat_notifications": 7
+  }
+ },
+ "per_rule": {
+  "HostConntrackLimit|warning": {
+   "episodes": 27,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 11,
+   "kinds": {
+    "conntrack_high": 27
+   }
+  },
+  "KubernetesHpaScaleMaximum|info": {
+   "episodes": 17,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 8,
+   "kinds": {
+    "hpa_at_max": 17
+   }
+  },
+  "HostHighCpuLoad|warning": {
+   "episodes": 7,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 7
+   }
+  },
+  "HostContextSwitchingHigh|warning": {
+   "episodes": 7,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 7
+   }
+  },
+  "HostUnusualDiskIo|warning": {
+   "episodes": 6,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 6
+   }
+  },
+  "KubernetesPodNotHealthy|warning": {
+   "episodes": 6,
+   "series": 6,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "job_failed": 3,
+    "disk_fill": 3
+   }
+  },
+  "HostCpuHighIowait|warning": {
+   "episodes": 5,
+   "series": 2,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 5
+   }
+  },
+  "KubernetesContainerOomKiller|warning": {
+   "episodes": 5,
+   "series": 5,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "outage_a": 3,
+    "oom_kill": 1,
+    "ksm_restart": 1
+   }
+  },
+  "KubernetesVolumeFullInFourDays|warning": {
+   "episodes": 4,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "db_backup": 4
+   }
+  },
+  "HostCpuLoadSaturation|warning": {
+   "episodes": 3,
+   "series": 2,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 3
+   }
+  },
+  "HostDiskIoSaturation|warning": {
+   "episodes": 3,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "nightly_batch": 3
+   }
+  },
+  "KubernetesPodCrashLooping|warning": {
+   "episodes": 3,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "outage_a": 3
+   }
+  },
+  "PrometheusTargetFlapping|warning": {
+   "episodes": 3,
+   "series": 3,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "scrape_gap": 3
+   }
+  },
+  "HostDiskMayFillIn24Hours|warning": {
+   "episodes": 2,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "disk_fill": 2
+   }
+  },
+  "HostOomKillDetected|warning": {
+   "episodes": 2,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "oom_kill": 1,
+    "ksm_restart": 1
+   }
+  },
+  "KubernetesHpaScaleInability|warning": {
+   "episodes": 2,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "hpa_at_max": 2
+   }
+  },
+  "CheckoutAvailabilityBudgetBurn|critical": {
+   "episodes": 2,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "outage_a": 1,
+    "outage_b": 1
+   }
+  },
+  "HostCpuStealNoisyNeighbor|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "cpu_steal": 1
+   }
+  },
+  "HostCpuIsUnderutilized|info": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "scrape_gap": 1
+   }
+  },
+  "HostOutOfDiskSpace|critical": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "disk_fill": 1
+   }
+  },
+  "KubernetesNodeDiskPressure|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "disk_fill": 1
+   }
+  },
+  "KubernetesCronjobFailing|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "job_failed": 1
+   }
+  },
+  "KubernetesJobFailed|warning": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "job_failed": 1
+   }
+  },
+  "CheckoutLatencyBudgetBurn|critical": {
+   "episodes": 1,
+   "series": 1,
+   "short_under_5m": 0,
+   "refires": 0,
+   "kinds": {
+    "outage_b": 1
+   }
+  }
+ },
+ "incidents": [
+  {
+   "t": 1796791110.0,
+   "group": [
+    [
+     "namespace",
+     "monitoring"
+    ]
+   ],
+   "close": 1796809710.0,
+   "updates": 0,
+   "kinds": [
+    "disk_fill"
+   ],
+   "first_kinds": [
+    "disk_fill"
+   ],
+   "actionable": true,
+   "night": true,
+   "alerts": [
+    "HostOutOfDiskSpace"
+   ]
+  },
+  {
+   "t": 1796913030.0,
+   "group": [
+    [
+     "namespace",
+     "shop"
+    ]
+   ],
+   "close": 1796916330.0,
+   "updates": 0,
+   "kinds": [
+    "outage_a"
+   ],
+   "first_kinds": [
+    "outage_a"
+   ],
+   "actionable": true,
+   "night": false,
+   "alerts": [
+    "CheckoutAvailabilityBudgetBurn"
+   ]
+  },
+  {
+   "t": 1797108240.0,
+   "group": [
+    [
+     "namespace",
+     "shop"
+    ]
+   ],
+   "close": 1797111840.0,
+   "updates": 2,
+   "kinds": [
+    "outage_b"
+   ],
+   "first_kinds": [
+    "outage_b"
+   ],
+   "actionable": true,
+   "night": false,
+   "alerts": [
+    "CheckoutAvailabilityBudgetBurn",
+    "CheckoutLatencyBudgetBurn"
+   ]
+  }
+ ]
+}
