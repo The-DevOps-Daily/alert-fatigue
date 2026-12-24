@@ -35,7 +35,7 @@ kube-prometheus-stack ServiceMonitors attach. Each seed is one week plus two qui
 | --- | --- | --- |
 | Bad checkout release: 20-40% of checkout requests fail, the pods leak memory and get OOM-killed, rolled back after 35-50 min | a weekday afternoon | incident |
 | Payment dependency degrades: 15-30% 5xx and slow checkout for 35-55 min, no pod, node or resource signal | Friday or Saturday evening | incident |
-| Debug logging fills `/` on one node at 1.5-2.2 GB/h; kubelet image GC, DiskPressure, evictions; fixed the next morning | a weekday | incident |
+| Debug logging fills `/` on one node at 1.5-2.2 GiB/h; kubelet image GC, DiskPressure, evictions; fixed the next morning | a weekday | incident |
 | Patch night: every worker drained and rebooted, one at a time | one night, 03:00 | noise |
 | Nightly report CronJob: CPU, iowait, temp files; fails 3 times on one night and the failed Job stays until someone deletes it | every night, 02:00 | noise / ticket |
 | Nightly database dump onto the payments volume | every night, 01:00 | noise |
@@ -78,6 +78,8 @@ change anything. In the held-out weeks:
 - kps-stock sent no pages; kps-slo sent 5, all for an outage.
 - Neither stock set paged either user-facing outage in any week. The slo configurations paged
   5 of the 6 held-out outages, 15 to 23 minutes after the first failed request.
+- `for: 5m` delayed the disk-fill page by about 3.7 hours (or dropped it) in the hygiene and slo
+  configurations: the first DiskPressure lasts about 5 minutes.
 - The slo configurations missed the bad release in seed 3, which breaks the claim in
   [CLAIM.md](CLAIM.md) (see the known issue below for why it was short).
 
@@ -85,11 +87,11 @@ change anything. In the held-out weeks:
 
 `sim/scenario.py` schedules weekday deploys at random and does not keep them out of the bad
 release window. In seed 3 a normal checkout deploy came 12 minutes after the bad one and replaced
-its pods, so checkout errors lasted 14.5 minutes (`minutes_1m_error_ratio_over_1pct` in
-`results/seed-3/sli-peaks.json`) while `ground-truth.json` still records the outage until the
-rollback, 45 minutes after the start. No other seed has a checkout deploy inside the outage. We
-left it as it is: fixing it after seeing the held-out result would change a held-out week, and
-only in our favour.
+its pods, so the 1-minute checkout error ratio stayed above 1% for 14.5 minutes
+(`minutes_1m_error_ratio_over_1pct` in `results/seed-3/sli-peaks.json`) while `ground-truth.json`
+still records the outage for 49 minutes, until 4 minutes after the scheduled rollback. No other seed has a checkout deploy inside the outage. We
+left it as it is: fixing it after seeing the held-out result would change a held-out week, most
+likely in our favour.
 
 ## Live check
 
